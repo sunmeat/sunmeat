@@ -338,7 +338,7 @@ Recently active repos scanned: **1** · With new PRs: **0** · With AI-marked PR
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"The effective exploitation of his powers of abstraction must be regarded as one of the most vital activities of a competent programmer."</i><br/>
-  <sub>— <b>Edsger W. Dijkstra</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"A computer is a stupid machine with the ability to do incredibly smart things, while computer programmers are smart people with the ability to do incredibly stupid things. They are, in short, a perfect match."</i><br/>
+  <sub>— <b>David Parnas</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
