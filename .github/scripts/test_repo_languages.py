@@ -30,6 +30,9 @@ class RepoLanguageTests(unittest.TestCase):
         quotes = lang.QUOTES.read_text(encoding="utf-8").splitlines()
         self.assertEqual(len(quotes), 100)
         self.assertEqual(len(set(quotes)), 100)
+        entries = lang.load_quotes()
+        self.assertTrue(all(len(entry) == 4 and all(entry) for entry in entries))
+        self.assertTrue(any(entry[1] == "Linus Torvalds" for entry in entries))
         with tempfile.TemporaryDirectory() as tmp:
             file = Path(tmp) / "README.md"
             file.write_text("before\n" + lang.QUOTE_START + "\n" + lang.QUOTE_END +
@@ -40,6 +43,8 @@ class RepoLanguageTests(unittest.TestCase):
                 lang.update_quote()
                 second = file.read_text(encoding="utf-8")
             self.assertNotEqual(first, second)
+            self.assertIn("— <b>", second)
+            self.assertIn("Quote collection</a>", second)
             self.assertTrue(second.startswith("before\n"))
             self.assertTrue(second.endswith("\nafter\n"))
 

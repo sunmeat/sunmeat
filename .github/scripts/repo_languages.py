@@ -178,13 +178,19 @@ def update(section):
     return True
 
 
+def load_quotes():
+    entries = [line.split("\t") for line in QUOTES.read_text(encoding="utf-8").splitlines()
+               if line.strip()]
+    if (len(entries) != 100 or any(len(entry) != 4 or not all(entry) for entry in entries)
+            or len({entry[0] for entry in entries}) != 100):
+        raise RuntimeError("Expected exactly 100 unique attributed programming quotes")
+    return entries
+
+
 def update_quote():
     from html import escape
 
-    quotes = [line.strip() for line in QUOTES.read_text(encoding="utf-8").splitlines()
-              if line.strip()]
-    if len(quotes) != 100 or len(set(quotes)) != 100:
-        raise RuntimeError("Expected exactly 100 unique programming quotes")
+    quotes = load_quotes()
     old = README.read_text(encoding="utf-8")
     if old.count(QUOTE_START) != 1 or old.count(QUOTE_END) != 1:
         raise RuntimeError("Missing or duplicate README quote markers")
@@ -192,11 +198,12 @@ def update_quote():
     if first >= last:
         raise RuntimeError("Reversed README quote markers")
     current = old[first:last]
-    choices = [quote for quote in quotes if escape(quote) not in current]
-    selected = random.choice(choices or quotes)
+    choices = [entry for entry in quotes if escape(entry[0]) not in current]
+    quote, author, source, url = random.choice(choices or quotes)
     section = ('\n<p align="center">\n'
-               f'  <i>"{escape(selected)}"</i><br/>\n'
-               '  <sub>— Programming reflections · Random quote (1 of 100)</sub>\n'
+               f'  <i>"{escape(quote)}"</i><br/>\n'
+               f'  <sub>— <b>{escape(author)}</b> · {escape(source)} · '
+               f'<a href="{escape(url)}">Quote collection</a></sub>\n'
                '</p>\n')
     README.write_text(old[:first] + section + old[last:], encoding="utf-8")
 

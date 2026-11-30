@@ -1,100 +1,100 @@
-Good code makes the next question easier to answer.
-Every abstraction should earn the complexity it introduces.
-A useful error message is a small act of kindness.
-The best debugger starts with a reproducible problem.
-A test is a promise about tomorrow's behavior.
-Code reviews are conversations, not competitions.
-Readable code is a gift to your future self.
-The fastest fix is often a better understanding of the bug.
-A name should explain why a value exists, not just what it contains.
-Good architecture makes change less frightening.
-The smallest useful program is better than the largest unfinished one.
-A working prototype is the beginning of a question, not the end.
-A dependency is a decision you will maintain.
-Make failure understandable before making success spectacular.
-A good interface tells the truth about what it can do.
-The best optimization begins with a measurement.
-A comment should explain the decision that the code cannot.
-Every edge case was once someone's ordinary day.
-The compiler checks syntax; the developer must check intent.
-Debugging is the art of replacing assumptions with evidence.
-A clever solution is only clever if someone else can maintain it.
-Version control is a memory that doesn't rely on memory.
-The best commit tells one coherent story.
-A function should be easy to trust and hard to misuse.
-Make the common path simple and the uncommon path possible.
-A bug report is an invitation to understand another perspective.
-The cost of software includes the cost of changing it.
-The first draft of a solution is a chance to learn.
-A well-chosen invariant can save a thousand defensive checks.
-An API is a conversation between people who may never meet.
-A test suite should make courage cheaper.
-A little duplication is sometimes cheaper than the wrong abstraction.
-Good documentation answers the question just before someone asks it.
-Never mistake fewer lines for less complexity.
-A successful deployment is not the same as a successful product.
-A useful log explains what happened without exposing what should stay private.
-A timeout is a design decision, not an accident.
-A stable system knows how to recover.
-The best cache is the one whose invalidation you understand.
-A retry without a limit is a problem waiting to grow.
-If everything is urgent, nothing has been prioritized.
-A data model is a theory about the world.
-Correctness is a feature that every other feature depends on.
-The best automation removes a recurring decision, not just a recurring click.
-A failing test is useful information, not a personal criticism.
-Separate what changes often from what changes rarely.
-The easier code is to delete, the easier it is to evolve.
-A good boundary protects both sides of an interface.
-Before adding a framework, identify the problem it solves.
-A small experiment can replace a large argument.
-Design for the user who is tired, distracted, or in a hurry.
-Security starts where convenience stops being questioned.
-Permissions should describe needs, not ambitions.
-An empty state is part of the product, not a missing feature.
-The happy path is only one route through the system.
-A useful metric changes a decision.
-Measure latency where people actually experience it.
-A backup is only as useful as its tested restore.
-A database constraint is a rule that doesn't forget.
-A migration is a conversation between yesterday's data and tomorrow's code.
-A queue changes when work happens, not whether work matters.
-Concurrency makes timing part of correctness.
-A race condition is a reminder that the world doesn't execute linearly.
-A clear state transition is better than a mysterious flag.
-Prefer explicit uncertainty to silent guesses.
-A good default makes the safe choice easy.
-The best validation happens before invalid data becomes someone else's problem.
-A great developer learns to ask smaller, sharper questions.
-Teaching code reveals the assumptions that writing code hides.
-A student's question can be the best test of an explanation.
-The first working solution deserves a second look, not immediate worship.
-Programming is a conversation with constraints.
-An elegant algorithm still needs honest input.
-A loop is easier to reason about when its stopping point is clear.
-The right data structure makes the algorithm feel inevitable.
-A benchmark without context is just a number.
-A performance improvement should survive a realistic workload.
-The hardest part of a feature is often deciding what not to build.
-A refactor should preserve behavior while improving understanding.
-A clean diff makes a good review possible.
-Small changes make large systems less risky to maintain.
-A broken build is a shared problem with a shared solution.
-Continuous integration turns surprises into earlier surprises.
-A release should be boring for the people who operate it.
-A rollback plan is part of a deployment plan.
-A monitoring dashboard should lead to an action, not merely a screenshot.
-Good software respects the limits of the machines running it.
-An accessible interface is a better interface.
-A localization bug is still a bug, even if you cannot read it.
-A readable error beats a beautiful crash screen.
-The best tool is the one that removes friction without hiding important details.
-Technical debt is easier to manage when the trade-off is recorded.
-A TODO without context is a puzzle left for a stranger.
-A design document is useful even when the design changes.
-Software evolves through decisions, not through declarations of perfection.
-A good question can save more time than a fast answer.
-Learn the rules well enough to recognize when they no longer fit.
-A program is finished when it serves its purpose, not when it has no possible improvements.
-The best code is the code that helps someone do something worthwhile.
-Keep learning; today's unfamiliar bug is tomorrow's familiar lesson.
+Talk is cheap. Show me the code.	Linus Torvalds	Linux kernel mailing list (2000)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+We should forget about small efficiencies, say about 97% of the time: premature optimization is the root of all evil. Yet we should not pass up our opportunities in that critical 3%.	Donald Knuth	Donald Knuth, Structured Programming with go to Statements, JACM Computing Surveys, Vol 6, No. 4, Dec. 1974, p.268	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it.	Brian W. Kernighan & P. J. Plauger	Brian Kernighan and P.J. Plauger, The Elements of Programming Style	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Any fool can write code that a computer can understand. Good programmers write code that humans can understand.	Martin Fowler	Martin Fowler, Refactoring	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Programs must be written for people to read, and only incidentally for machines to execute.	Harold Abelson & Gerald Jay Sussman	Abelson & Sussman, "Structure and Interpretation of Computer Programs"	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Adding manpower to a late software project makes it later.	Fred Brooks	The Mythical Man-Month	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Testing can be a very effective way to show the presence of bugs, but it is hopelessly inadequate for showing their absence.	Edsger W. Dijkstra	Notes on Structured Programming	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+There are only two kinds of languages: the ones people complain about and the ones nobody uses.	Bjarne Stroustrup	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+You can’t trust code that you did not totally create yourself.	Ken Thompson	Reflections on Trusting Trust (1984)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+C is quirky, flawed, and an enormous success.	Dennis Ritchie	The Development of the C Language (1993)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+We may say most aptly that the Analytical Engine weaves algebraical patterns just as the Jacquard loom weaves flowers and leaves.	Ada Lovelace	Notes on the Analytical Engine, Note A (1843)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+The purpose of computing is insight, not numbers.	Richard Hamming	Numerical Methods for Scientists and Engineers	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Beware of bugs in the above code; I have only proved it correct, not tried it.	Donald Knuth	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Cool URIs don't change.	Tim Berners-Lee	Cool URIs don't change (W3C, 1998)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+A man provided with paper, pencil, and rubber, and subject to strict discipline, is in effect a universal machine.	Alan Turing	Intelligent Machinery (1948)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Machines take me by surprise with great frequency.	Alan Turing	Computing Machinery and Intelligence (1950)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Simplicity is prerequisite for reliability.	Edsger W. Dijkstra	How do we tell truths that might hurt? (1975)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+The computing scientist’s main challenge is not to get confused by the complexities of his own making.	Edsger W. Dijkstra	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+The tools we use have a profound and devious influence on our thinking habits, and therefore on our thinking abilities.	Edsger W. Dijkstra	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+When in doubt, use brute force.	Ken Thompson	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Controlling complexity is the essence of computer programming.	Brian Kernighan	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+A language that doesn’t have everything is actually easier to program in than some that do.	Dennis Ritchie	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+The most important single aspect of software development is to be clear about what you are trying to build.	Bjarne Stroustrup	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Science is what we understand well enough to explain to a computer. Art is everything else we do.	Donald Knuth	Foreword to A=B (1996)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Within C++, there is a much smaller and cleaner language struggling to get out.	Bjarne Stroustrup	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Anybody who comes to you and says he has a perfect language is either naïve or a salesman.	Bjarne Stroustrup	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+I'm doing a free operating system (just a hobby, won't be big and professional like GNU).	Linus Torvalds	comp.os.minix announcement (1991)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+If you need more than 3 levels of indentation, you're screwed anyway, and should fix your program.	Linus Torvalds	Linux kernel coding style	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+I'm not a great programmer; I'm just a good programmer with great habits.	Kent Beck	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+With testing, I know straight away when I added a bug. That lets me fix the bug immediately, before it can crawl off and hide.	Martin Fowler	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+If you have a procedure with 10 parameters, you probably missed some.	Alan Perlis	Epigrams on Programming (1982)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+A language that doesn't affect the way you think about programming, is not worth knowing.	Alan Perlis	Epigrams on Programming (1982)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Simplicity does not precede complexity, but follows it.	Alan Perlis	Epigrams on Programming (1982)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+A programming language is low level when its programs require attention to the irrelevant.	Alan Perlis	Epigrams on Programming (1982)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+The effective exploitation of his powers of abstraction must be regarded as one of the most vital activities of a competent programmer.	Edsger W. Dijkstra	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Fools ignore complexity. Pragmatists suffer it. Some can avoid it. Geniuses remove it.	Alan Perlis	Epigrams on Programming (1982)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Every program has (at least) two purposes: the one for which it was written and another for which it wasn't.	Alan Perlis	Epigrams on Programming (1982)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+One man's constant is another man's variable.	Alan Perlis	Epigrams on Programming (1982)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+It is easier to change the specification to fit the program than vice versa.	Alan Perlis	Epigrams on Programming (1982)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+What we wanted to preserve was not just a good environment in which to do programming, but a system around which fellowship could form.	Dennis M. Ritchie	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+I invented the term 'Object-Oriented', and I can tell you I did not have C++ in mind.	Alan Kay	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Most good programmers do programming not because they expect to get paid or get adulation by the public, but because it is fun to program.	Linus Torvalds	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Within a computer, natural language is unnatural.	Alan Perlis	Epigrams on Programming (1982)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Much of the essence of building a program is in fact the debugging of the specification.	Fred Brooks	No Silver Bullet (1987)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Typing is no substitute for thinking.	Richard Hamming	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+A programmer who subconsciously views himself as an artist will enjoy what he does and will do it better.	Donald Knuth	Computer Programming as an Art (1974)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Software gets slower faster than hardware gets faster.	Niklaus Wirth	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+C makes it easy to shoot yourself in the foot; C++ makes it harder, but when you do it blows your whole leg off.	Bjarne Stroustrup	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+It is better to have 100 functions operate on one data structure than to have 10 functions operate on 10 data structures.	Alan Perlis	Epigrams on Programming (1982)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+The most effective debugging tool is still careful thought, coupled with judiciously placed print statements.	Brian Kernighan	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+The purpose of abstraction is not to be vague, but to create a new semantic level in which one can be absolutely precise.	Edsger W. Dijkstra	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Sometimes, the elegant implementation is a function. Not a method. Not a class. Not a framework. Just a function.	John Carmack	Programming Quotes API collection	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+There is no programming language, no matter how structured, that will prevent programmers from making bad programs.	Lawrence Flon	Larry Flon (1975) "On research in structured programming". SIGPLAN Not., 10(10), pp.16–17	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+The competent programmer is fully aware of the strictly limited size of his own skull; therefore he approaches the programming task in full humility, and among other things he avoids clever tricks like the plague	Edsger W. Dijkstra	The Humble Programmer (1972)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+LISP has assisted a number of our most gifted fellow humans in thinking previously impossible thoughts.	Edsger W. Dijkstra	The Humble Programmer (1972)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+As soon as an Analytical Engine exists, it will necessarily guide the future course of science.	Charles Babbage	Passages from the Life of a Philosopher	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+The use of COBOL cripples the mind; its teaching should, therefore, be regarded as a criminal offense.	Edsger W. Dijkstra	How do we tell truths that might hurt? (1975)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+If you want more effective programmers, you will discover that they should not waste their time debugging, they should not introduce the bugs to start with.	Edsger W. Dijkstra	The Humble Programmer (1972)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+It is practically impossible to teach good programming to students that have had a prior exposure to BASIC: as potential programmers they are mentally mutilated beyond hope of regeneration.	Edsger W. Dijkstra	How do we tell truths that might hurt? (1975)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+A picture may be worth a thousand words, a formula is worth a thousand pictures.	Edsger W. Dijkstra	Dijkstra (EWD1239: A first exploration of effective reasoning)	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Computers themselves can do only stupidly straightforward things. The reason they are so useful is that they do these things at an incredibly high speed.	Marijn Haverbeke	Eloquent JavaScript	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+There are many terrible mistakes to make in program design, so go ahead and make them so that you understand them better.	Marijn Haverbeke	Eloquent JavaScript	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Simplicity and elegance are unpopular because they require hard work and discipline to achieve and education to be appreciated.	Edsger W. Dijkstra	https://www.cs.utexas.edu/users/EWD/transcriptions/EWD12xx/EWD1243a.html	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Educators, generals, dieticians, psychologists, and parents program. Armies, students, and some societies are programmed.	Alan Perlis	Structure and Interpretation of Computer Programs	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+For all its power, the computer is a harsh taskmaster. Its programs must be correct, and what we wish to say must be said accurately in every detail.	Alan Perlis	Structure and Interpretation of Computer Programs	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Computers are the most complex objects we human beings have ever created, but in a fundamental sense they are remarkably simple.	Danny Hillis	The Pattern On The Stone: The Simple Ideas That Make Computers Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+The magic of a computer lies in its ability to become almost anything you can imagine, as long as you can explain exactly what that is.	Danny Hillis	The Pattern On The Stone: The Simple Ideas That Make Computers Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+A skilled programmer is like a poet who can put into words those ideas that others find inexpressible.	Danny Hillis	The Pattern On The Stone: The Simple Ideas That Make Computers Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Every computer language has its Shakespeares, and it is a joy to read their code. A well-written computer program possesses style, finesse, even humor—and a clarity that rivals the best prose.	Danny Hillis	The Pattern On The Stone: The Simple Ideas That Make Computers Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Human beings are not accustomed to being perfect, and few areas of human activity demand it. Adjusting to the requirement for perfection is, I think, the most difficult part of learning to program.	Fred Brooks	The Mythical Man-Month	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Because of optimism, we usually expect the number of bugs to be smaller than it turns out to be. Therefore testing is usually the most mis-scheduled part of programming.	Fred Brooks	The Mythical Man-Month	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+The separation of architectural effort from implementation is a very powerful way of getting conceptual integrity on very large projects.	Fred Brooks	The Mythical Man-Month	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+The general tendency is to over-design the second system, using all the ideas and frills that were cautiously sidetracked on the first one.	Fred Brooks	The Mythical Man-Month	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Coding is "90 percent finished" for half of the total coding time. Debugging is "99 percent complete" most of the time.	Fred Brooks	The Mythical Man-Month	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+The complexity of software is an essential property, not an accidental one. Hence descriptions of a software entity that abstract away its complexity often abstract away its essence.	Fred Brooks	The Mythical Man-Month	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+A programming systems product takes about nine times as much effort as the component programs written separately for private use.	Fred Brooks	The Mythical Man-Month	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+My rule of thumb is 1/3 of the schedule for design, 1/6 for coding, 1/4 for component testing, and 1/4 for system testing.	Fred Brooks	The Mythical Man-Month	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Adding people to a software project increases the total effort necessary in three ways: the work and disruption of repartitioning itself, training the new people, and added intercommunication.	Fred Brooks	The Mythical Man-Month	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+All repairs tend to destroy structure, to increase the entropy and disorder of a system.	Fred Brooks	The Mythical Man-Month	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+The more code you have, the more places there are for bugs to hide.	Rich Skrenta	http://www.skrenta.com/2007/05/code_is_our_enemy.html	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+The best way to know that you have found the last bug is never to find the first bug.	Harlan Mills	Myths and Realities in Software Development	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+I can build a reliable system with thousands of bugs, if you let me choose my bugs carefully.	David Parnas	Myths and Realities in Software Development	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Hardware is the part you can replace. Software is the part you have to keep, because it’s so expensive and nobody understands it any more.	Jim Horning	Myths and Realities in Software Development	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Really good programs live forever.	Charles Simonyi	Programmers at Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+As with most projects, the last two percent takes fifty percent of the time.	John Warnock	Programmers at Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+It's fun to sit at a terminal and let the code flow. It sounds strange, but it just comes out my brain; once I'm started, I don't have to think about it.	Gary Kildall	Programmers at Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+What is programming? Some people call it a science, some people call it an art, some people call it a skill. I think it has aspects of all three.	Charles Simonyi	Programmers at Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+If you ever talk to a great programmer, you'll find he knows his tools like an artist knows his paintbrushes.	Bill Gates	Programmers at Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+The most important part of writing a program is designing the data structures.	Dan Bricklin	Programmers at Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Programming is the ultimate field for someone who likes to tinker.	Ray Ozzie	Programmers at Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+I think the best way to supervise is by personal example and by frequent code reviews.	Charles Simonyi	Programmers at Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+There are some basic techniques to control complexity. Fundamentally, I divide and conquer, break things down, and try to write reasonably precise descriptions of what each piece is supposed to do.	Butler Lampson	Programmers at Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+A beautiful program is like a beautiful theorem: It does the job elegantly.	Butler Lampson	Programmers at Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+I start with drawing the data structures, and I spend a lot of time thinking about them. I also think about what the program has to go through before I start writing code.	Gary Kildall	Programmers at Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+One of the things I’ve been pushing is code reading. I think that is the most useful thing that a community of programmers can do for each other—spend time on a regular basis reading each other’s code.	Douglas Crockford	Coders at Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+Readability of code is now my first priority. It’s more important than being fast, almost as important as being correct, but I think being readable is actually the most likely way of making it correct.	Douglas Crockford	Coders at Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+If you start removing things, if you get to the point where if you were to remove anything more it would not work any more — at this point it is beautiful.	Joe Armstrong	Coders at Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+I characterize functional programming as a radical and elegant attack on the whole enterprise of writing programs.	Simon Peyton Jones	Coders at Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+I’ve never been a lover of existing code. Code by itself almost rots and it’s gotta be rewritten. Even when nothing has changed, for some reason it rots.	Ken Thompson	Coders at Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
+The problem is that coding isn’t fun if all you can do is call things out of a library, if you can’t write the library yourself.	Donald Knuth	Coders at Work	https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json
