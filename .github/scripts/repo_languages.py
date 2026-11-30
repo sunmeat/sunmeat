@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
-"""Show the top 15 GitHub Linguist languages across all owned repositories."""
+"""Show the top 10 GitHub Linguist languages across all owned repositories."""
 import json
 import os
-import random
 import sys
 import time
 from collections import Counter
@@ -18,11 +17,8 @@ TOKEN = os.getenv("GH_TOKEN", "")
 README = Path(os.getenv("REPO_LANGUAGES_README", "README.md"))
 START = "<!--START_SECTION:repo-languages-->"
 END = "<!--END_SECTION:repo-languages-->"
-TOP_N = 15
+TOP_N = 10
 UNRANKED_FORMAT = "Rich Text Format"
-QUOTE_START = "<!--START_SECTION:programming-quote-->"
-QUOTE_END = "<!--END_SECTION:programming-quote-->"
-QUOTES = Path(__file__).with_name("programming_quotes.txt")
 
 
 def api(path, params=None):
@@ -178,42 +174,11 @@ def update(section):
     return True
 
 
-def load_quotes():
-    entries = [line.split("\t") for line in QUOTES.read_text(encoding="utf-8").splitlines()
-               if line.strip()]
-    if (len(entries) != 100 or any(len(entry) != 4 or not all(entry) for entry in entries)
-            or len({entry[0] for entry in entries}) != 100):
-        raise RuntimeError("Expected exactly 100 unique attributed programming quotes")
-    return entries
-
-
-def update_quote():
-    from html import escape
-
-    quotes = load_quotes()
-    old = README.read_text(encoding="utf-8")
-    if old.count(QUOTE_START) != 1 or old.count(QUOTE_END) != 1:
-        raise RuntimeError("Missing or duplicate README quote markers")
-    first, last = old.index(QUOTE_START) + len(QUOTE_START), old.index(QUOTE_END)
-    if first >= last:
-        raise RuntimeError("Reversed README quote markers")
-    current = old[first:last]
-    choices = [entry for entry in quotes if escape(entry[0]) not in current]
-    quote, author, source, url = random.choice(choices or quotes)
-    section = ('\n<p align="center">\n'
-               f'  <i>"{escape(quote)}"</i><br/>\n'
-               f'  <sub>— <b>{escape(author)}</b> · {escape(source)} · '
-               f'<a href="{escape(url)}">Quote collection</a></sub>\n'
-               '</p>\n')
-    README.write_text(old[:first] + section + old[last:], encoding="utf-8")
-
-
 if __name__ == "__main__":
     try:
         totals, repo_counts, scanned, nonempty, private, forks = collect()
         changed = update(render(totals, repo_counts, scanned, nonempty, private, forks,
                                 datetime.now(timezone.utc)))
-        update_quote()
         print(f"Repositories={scanned}, languages={len(totals)}, updated={changed}")
     except (RuntimeError, OSError, ValueError) as exc:
         print("ERROR:", exc, file=sys.stderr)

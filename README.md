@@ -240,7 +240,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 ### 🧬 Languages Across My GitHub Repositories
 
 <!--START_SECTION:repo-languages-->
-**Top 15 languages across all my GitHub repositories**
+**Top 10 languages across all my GitHub repositories**
 
 | # | Language | Share of code | Distribution | Repositories | Detected size |
 |--:|:--|--:|:--|--:|--:|
@@ -254,14 +254,9 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 | 8 | Java | **1.43%** | ░░░░░░░░░░░░░░░░░░░░ | 21 | 541.62 KiB |
 | 9 | C | **0.32%** | ░░░░░░░░░░░░░░░░░░░░ | 4 | 121.62 KiB |
 | 10 | CMake | **0.09%** | ░░░░░░░░░░░░░░░░░░░░ | 1 | 34.51 KiB |
-| 11 | TSQL | **0.05%** | ░░░░░░░░░░░░░░░░░░░░ | 2 | 19.91 KiB |
-| 12 | PowerShell | **0.04%** | ░░░░░░░░░░░░░░░░░░░░ | 7 | 16.75 KiB |
-| 13 | SCSS | **0.03%** | ░░░░░░░░░░░░░░░░░░░░ | 1 | 10.13 KiB |
-| 14 | Shell | **0.03%** | ░░░░░░░░░░░░░░░░░░░░ | 9 | 9.52 KiB |
-| 15 | Dockerfile | **0.01%** | ░░░░░░░░░░░░░░░░░░░░ | 6 | 2.89 KiB |
 
 **Languages/formats found:** 18 · **Repositories scanned:** 274 (254 with language data, 23 accessible private, 6 forks) · **Detected code:** 36.89 MiB.
-**Other 2 languages:** 0.00% of detected code.
+**Other 7 languages:** approximately 0.16% of detected code.
 **Unranked file format — Rich Text Format:** 39.44% · 1 repositories · 14.55 MiB (included in overall totals, not in the ranking).
 
 **Last successful refresh:** 30 Nov 2026, 13:04:34 UTC · 30 Nov 2026, 15:04:34 EET (Kyiv)

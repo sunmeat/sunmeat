@@ -1,0 +1,55 @@
+name: Programming Quote Rotation
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '2-59/5 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/programming-quote.yml'
+      - '.github/scripts/programming_quote.py'
+      - '.github/scripts/programming_quotes.txt'
+      - '.github/scripts/test_programming_quote.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: programming-quote-rotation
+  cancel-in-progress: false
+
+jobs:
+  rotate:
+    if: github.repository == 'sunmeat/sunmeat'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+
+      - name: Test quote pool and rotation
+        run: python3 -m unittest discover -s .github/scripts -p 'test_programming_quote.py'
+
+      - name: Rotate only the quote section
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 .github/scripts/programming_quote.py
+            if git diff --quiet -- README.md; then
+              exit 0
+            fi
+            git add README.md
+            git commit -m 'chore: rotate programming quote [skip ci]'
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 2
+          done
+          echo 'Unable to push quote after five attempts.' >&2
+          exit 1
