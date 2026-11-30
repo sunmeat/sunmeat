@@ -256,10 +256,10 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 | 10 | CMake | **0.09%** | ░░░░░░░░░░░░░░░░░░░░ | 1 | 34.51 KiB |
 
 **Languages/formats found:** 18 · **Repositories scanned:** 274 (254 with language data, 23 accessible private, 6 forks) · **Detected code:** 36.89 MiB.
-**Other 7 languages:** approximately 0.16% of detected code.
+**Other 7 languages:** 0.16% of detected code.
 **Unranked file format — Rich Text Format:** 39.44% · 1 repositories · 14.55 MiB (included in overall totals, not in the ranking).
 
-**Last successful refresh:** 30 Nov 2026, 13:04:34 UTC · 30 Nov 2026, 15:04:34 EET (Kyiv)
+**Last successful refresh:** 30 Nov 2026, 13:08:57 UTC · 30 Nov 2026, 15:08:57 EET (Kyiv)
 
 <sub>Data: GitHub Linguist /languages API. Percentages use detected file bytes across all detected languages and formats (including unranked RTF), not repository counts, lines written, or time spent. All accessible owned repositories are included, including forks and archived repos. Private repos require a permitted token; only aggregate statistics are exposed. GitHub Linguist can exclude generated and vendor code. Scheduled hourly.</sub>
 <!--END_SECTION:repo-languages-->
