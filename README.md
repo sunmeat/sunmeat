@@ -242,8 +242,6 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 <!--START_SECTION:repo-languages-->
 **Top 15 languages across all my GitHub repositories**
 
-<sub>The previous snapshot contains 9 ranked entries; the remaining entries will appear after the next successful hourly refresh.</sub>
-
 | # | Language | Share of code | Distribution | Repositories | Detected size |
 |--:|:--|--:|:--|--:|--:|
 | 1 | JavaScript | **13.04%** | ███░░░░░░░░░░░░░░░░░ | 109 | 4.81 MiB |
@@ -255,12 +253,18 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 | 7 | HTML | **4.82%** | █░░░░░░░░░░░░░░░░░░░ | 140 | 1.78 MiB |
 | 8 | Java | **1.43%** | ░░░░░░░░░░░░░░░░░░░░ | 21 | 541.62 KiB |
 | 9 | C | **0.32%** | ░░░░░░░░░░░░░░░░░░░░ | 4 | 121.62 KiB |
+| 10 | CMake | **0.09%** | ░░░░░░░░░░░░░░░░░░░░ | 1 | 34.51 KiB |
+| 11 | TSQL | **0.05%** | ░░░░░░░░░░░░░░░░░░░░ | 2 | 19.91 KiB |
+| 12 | PowerShell | **0.04%** | ░░░░░░░░░░░░░░░░░░░░ | 7 | 16.75 KiB |
+| 13 | SCSS | **0.03%** | ░░░░░░░░░░░░░░░░░░░░ | 1 | 10.13 KiB |
+| 14 | Shell | **0.03%** | ░░░░░░░░░░░░░░░░░░░░ | 9 | 9.52 KiB |
+| 15 | Dockerfile | **0.01%** | ░░░░░░░░░░░░░░░░░░░░ | 6 | 2.89 KiB |
 
 **Languages/formats found:** 18 · **Repositories scanned:** 274 (254 with language data, 23 accessible private, 6 forks) · **Detected code:** 36.89 MiB.
-**Other 8 languages:** 0.25% of detected code.
+**Other 2 languages:** 0.00% of detected code.
 **Unranked file format — Rich Text Format:** 39.44% · 1 repositories · 14.55 MiB (included in overall totals, not in the ranking).
 
-**Last successful refresh:** 30 Nov 2026, 11:44:57 UTC · 30 Nov 2026, 13:44:57 EET (Kyiv)
+**Last successful refresh:** 30 Nov 2026, 13:01:25 UTC · 30 Nov 2026, 15:01:25 EET (Kyiv)
 
 <sub>Data: GitHub Linguist /languages API. Percentages use detected file bytes across all detected languages and formats (including unranked RTF), not repository counts, lines written, or time spent. All accessible owned repositories are included, including forks and archived repos. Private repos require a permitted token; only aggregate statistics are exposed. GitHub Linguist can exclude generated and vendor code. Scheduled hourly.</sub>
 <!--END_SECTION:repo-languages-->
@@ -339,7 +343,7 @@ Recently active repos scanned: **1** · With new PRs: **0** · With AI-marked PR
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"Good code makes the next question easier to answer."</i><br/>
+  <i>"The best cache is the one whose invalidation you understand."</i><br/>
   <sub>— Programming reflections · Random quote (1 of 100)</sub>
 </p>
 <!--END_SECTION:programming-quote-->
