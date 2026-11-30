@@ -240,27 +240,29 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 ### 🧬 Languages Across My GitHub Repositories
 
 <!--START_SECTION:repo-languages-->
-**Top 10 languages across all my GitHub repositories**
+**Top 15 languages across all my GitHub repositories**
+
+<sub>The previous snapshot contains 9 ranked entries; the remaining entries will appear after the next successful hourly refresh.</sub>
 
 | # | Language | Share of code | Distribution | Repositories | Detected size |
 |--:|:--|--:|:--|--:|--:|
-| 1 | Rich Text Format | **39.44%** | ████████░░░░░░░░░░░░ | 1 | 14.55 MiB |
-| 2 | JavaScript | **13.04%** | ███░░░░░░░░░░░░░░░░░ | 109 | 4.81 MiB |
-| 3 | TypeScript | **11.30%** | ██░░░░░░░░░░░░░░░░░░ | 21 | 4.17 MiB |
-| 4 | Python | **10.52%** | ██░░░░░░░░░░░░░░░░░░ | 40 | 3.88 MiB |
-| 5 | C# | **8.09%** | ██░░░░░░░░░░░░░░░░░░ | 94 | 2.98 MiB |
-| 6 | C++ | **5.52%** | █░░░░░░░░░░░░░░░░░░░ | 49 | 2.04 MiB |
-| 7 | CSS | **5.26%** | █░░░░░░░░░░░░░░░░░░░ | 125 | 1.94 MiB |
-| 8 | HTML | **4.82%** | █░░░░░░░░░░░░░░░░░░░ | 140 | 1.78 MiB |
-| 9 | Java | **1.43%** | ░░░░░░░░░░░░░░░░░░░░ | 21 | 541.62 KiB |
-| 10 | C | **0.32%** | ░░░░░░░░░░░░░░░░░░░░ | 4 | 121.62 KiB |
+| 1 | JavaScript | **13.04%** | ███░░░░░░░░░░░░░░░░░ | 109 | 4.81 MiB |
+| 2 | TypeScript | **11.30%** | ██░░░░░░░░░░░░░░░░░░ | 21 | 4.17 MiB |
+| 3 | Python | **10.52%** | ██░░░░░░░░░░░░░░░░░░ | 40 | 3.88 MiB |
+| 4 | C# | **8.09%** | ██░░░░░░░░░░░░░░░░░░ | 94 | 2.98 MiB |
+| 5 | C++ | **5.52%** | █░░░░░░░░░░░░░░░░░░░ | 49 | 2.04 MiB |
+| 6 | CSS | **5.26%** | █░░░░░░░░░░░░░░░░░░░ | 125 | 1.94 MiB |
+| 7 | HTML | **4.82%** | █░░░░░░░░░░░░░░░░░░░ | 140 | 1.78 MiB |
+| 8 | Java | **1.43%** | ░░░░░░░░░░░░░░░░░░░░ | 21 | 541.62 KiB |
+| 9 | C | **0.32%** | ░░░░░░░░░░░░░░░░░░░░ | 4 | 121.62 KiB |
 
-**Languages found:** 18 · **Repositories scanned:** 274 (254 with language data, 23 accessible private, 6 forks) · **Detected code:** 36.89 MiB.
+**Languages/formats found:** 18 · **Repositories scanned:** 274 (254 with language data, 23 accessible private, 6 forks) · **Detected code:** 36.89 MiB.
 **Other 8 languages:** 0.25% of detected code.
+**Unranked file format — Rich Text Format:** 39.44% · 1 repositories · 14.55 MiB (included in overall totals, not in the ranking).
 
 **Last successful refresh:** 30 Nov 2026, 11:44:57 UTC · 30 Nov 2026, 13:44:57 EET (Kyiv)
 
-<sub>Data: GitHub Linguist /languages API. Percentages use detected file bytes across all languages (not only the top ten), not repository counts, lines written, or time spent. All accessible owned repositories are included, including forks and archived repos. Private repos require a permitted token; only aggregate statistics are exposed. GitHub Linguist can exclude generated and vendor code. Scheduled hourly.</sub>
+<sub>Data: GitHub Linguist /languages API. Percentages use detected file bytes across all detected languages and formats (including unranked RTF), not repository counts, lines written, or time spent. All accessible owned repositories are included, including forks and archived repos. Private repos require a permitted token; only aggregate statistics are exposed. GitHub Linguist can exclude generated and vendor code. Scheduled hourly.</sub>
 <!--END_SECTION:repo-languages-->
 ---
 
@@ -332,17 +334,12 @@ Recently active repos scanned: **1** · With new PRs: **0** · With AI-marked PR
 </p>
 
 <p align="center">
-  <img src="https://github-visitor-counter-tau.vercel.app/api?username=sunmeat&amp;displayMode=topCountries&amp;theme=dark&amp;columns=8&amp;maxflags=250&amp;showlabels=true&amp;size=large" alt="Visitors by Country with Flags" />
-</p>
-<p align="center">
-  <sub>🌍 Top visitor countries (flags) — updates in real-time</sub>
-</p>
-
-<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d47a1,50:1a1f35,100:0d1117&height=120&section=footer&text=thanks+for+visiting!&fontSize=24&fontColor=5BB0F7&animation=fadeIn"/>
 </p>
 
+<!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"The best error message is the one that never shows up."</i><br/>
-  <sub>— Thomas Fuchs (and every lecturer ever)</sub>
+  <i>"Good code makes the next question easier to answer."</i><br/>
+  <sub>— Programming reflections · Random quote (1 of 100)</sub>
 </p>
+<!--END_SECTION:programming-quote-->

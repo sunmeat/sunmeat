@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Show the top 10 GitHub Linguist languages across all owned repositories."""
+"""Show the top 15 GitHub Linguist languages across all owned repositories."""
 import json
 import os
+import random
 import sys
 import time
 from collections import Counter
@@ -17,6 +18,11 @@ TOKEN = os.getenv("GH_TOKEN", "")
 README = Path(os.getenv("REPO_LANGUAGES_README", "README.md"))
 START = "<!--START_SECTION:repo-languages-->"
 END = "<!--END_SECTION:repo-languages-->"
+TOP_N = 15
+UNRANKED_FORMAT = "Rich Text Format"
+QUOTE_START = "<!--START_SECTION:programming-quote-->"
+QUOTE_END = "<!--END_SECTION:programming-quote-->"
+QUOTES = Path(__file__).with_name("programming_quotes.txt")
 
 
 def api(path, params=None):
@@ -116,10 +122,11 @@ def size_label(size):
 
 def render(totals, repo_counts, scanned, nonempty, private, forks, now):
     ordered = sorted(totals.items(), key=lambda item: (-item[1], item[0].casefold()))
+    ranked = [(lang, count) for lang, count in ordered if lang != UNRANKED_FORMAT]
     grand_total = sum(totals.values())
     kyiv = now.astimezone(ZoneInfo("Europe/Kyiv"))
     rows = []
-    for n, (lang, count) in enumerate(ordered[:10], 1):
+    for n, (lang, count) in enumerate(ranked[:TOP_N], 1):
         percentage = count * 100 / grand_total if grand_total else 0
         filled = min(20, round(percentage / 5))
         bar = "█" * filled + "░" * (20 - filled)
@@ -127,21 +134,29 @@ def render(totals, repo_counts, scanned, nonempty, private, forks, now):
                     f"| {bar} | {repo_counts[lang]:,} | {size_label(count)} |")
     if not rows:
         rows.append("| — | No language data | — | — | — | — |")
-    other = sum(value for _, value in ordered[10:])
+    other = sum(value for _, value in ranked[TOP_N:])
+    format_notes = []
+    if UNRANKED_FORMAT in totals:
+        size = totals[UNRANKED_FORMAT]
+        percentage = size * 100 / grand_total if grand_total else 0
+        format_notes.append(f"**Unranked file format — Rich Text Format:** {percentage:.2f}% · "
+                            f"{repo_counts[UNRANKED_FORMAT]:,} repositories · {size_label(size)} "
+                            "(included in overall totals, not in the ranking).")
     other_percent = other * 100 / grand_total if grand_total else 0
     return "\n".join([
-        "**Top 10 languages across all my GitHub repositories**", "",
+        f"**Top {TOP_N} languages across all my GitHub repositories**", "",
         "| # | Language | Share of code | Distribution | Repositories | Detected size |",
         "|--:|:--|--:|:--|--:|--:|", *rows, "",
-        f"**Languages found:** {len(ordered):,} · **Repositories scanned:** {scanned:,} "
+        f"**Languages/formats found:** {len(ordered):,} · **Repositories scanned:** {scanned:,} "
         f"({nonempty:,} with language data, {private:,} accessible private, {forks:,} forks) · "
         f"**Detected code:** {size_label(grand_total)}.",
-        f"**Other {max(len(ordered)-10, 0):,} languages:** {other_percent:.2f}% of detected code.",
+        f"**Other {max(len(ranked)-TOP_N, 0):,} languages:** {other_percent:.2f}% of detected code.",
+        *format_notes,
         "",
         f"**Last successful refresh:** {now:%d %b %Y, %H:%M:%S} UTC · "
         f"{kyiv:%d %b %Y, %H:%M:%S %Z} (Kyiv)", "",
         "<sub>Data: GitHub Linguist /languages API. Percentages use detected file bytes "
-        "across all languages (not only the top ten), not repository counts, lines "
+        "across all detected languages and formats (including unranked RTF), not repository counts, lines "
         "written, or time spent. All accessible owned repositories are included, "
         "including forks and archived repos. Private repos require a permitted token; "
         "only aggregate statistics are exposed. GitHub Linguist can exclude generated "
@@ -163,11 +178,35 @@ def update(section):
     return True
 
 
+def update_quote():
+    from html import escape
+
+    quotes = [line.strip() for line in QUOTES.read_text(encoding="utf-8").splitlines()
+              if line.strip()]
+    if len(quotes) != 100 or len(set(quotes)) != 100:
+        raise RuntimeError("Expected exactly 100 unique programming quotes")
+    old = README.read_text(encoding="utf-8")
+    if old.count(QUOTE_START) != 1 or old.count(QUOTE_END) != 1:
+        raise RuntimeError("Missing or duplicate README quote markers")
+    first, last = old.index(QUOTE_START) + len(QUOTE_START), old.index(QUOTE_END)
+    if first >= last:
+        raise RuntimeError("Reversed README quote markers")
+    current = old[first:last]
+    choices = [quote for quote in quotes if escape(quote) not in current]
+    selected = random.choice(choices or quotes)
+    section = ('\n<p align="center">\n'
+               f'  <i>"{escape(selected)}"</i><br/>\n'
+               '  <sub>— Programming reflections · Random quote (1 of 100)</sub>\n'
+               '</p>\n')
+    README.write_text(old[:first] + section + old[last:], encoding="utf-8")
+
+
 if __name__ == "__main__":
     try:
         totals, repo_counts, scanned, nonempty, private, forks = collect()
         changed = update(render(totals, repo_counts, scanned, nonempty, private, forks,
                                 datetime.now(timezone.utc)))
+        update_quote()
         print(f"Repositories={scanned}, languages={len(totals)}, updated={changed}")
     except (RuntimeError, OSError, ValueError) as exc:
         print("ERROR:", exc, file=sys.stderr)

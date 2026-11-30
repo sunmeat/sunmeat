@@ -9,18 +9,39 @@ import repo_languages as lang
 
 
 class RepoLanguageTests(unittest.TestCase):
-    def test_top_ten_and_percentages_use_all_languages(self):
-        totals = Counter({f"L{n:02d}": 1000*n for n in range(1, 13)})
+    def test_top_fifteen_and_percentages_include_unranked_rtf(self):
+        totals = Counter({f"L{n:02d}": 1000*n for n in range(1, 18)})
+        totals["Rich Text Format"] = 47000
         counts = Counter({name: 1 for name in totals})
         block = lang.render(totals, counts, 12, 12, 2, 1,
                             datetime(2026, 11, 4, 9, 15, 20, tzinfo=timezone.utc))
-        self.assertLess(block.index("| L12 |"), block.index("| L11 |"))
+        self.assertIn("**Top 15 languages", block)
+        self.assertIn("| 1 | L17 | **8.50%**", block)
+        self.assertIn("| 15 | L03 | **1.50%**", block)
         self.assertNotIn("| L01 |", block)
         self.assertNotIn("| L02 |", block)
-        self.assertIn("**15.38%**", block)
-        self.assertIn("**Other 2 languages:** 3.85%", block)
-        self.assertIn("**Languages found:** 12", block)
+        self.assertNotIn("| Rich Text Format |", block)
+        self.assertIn("**Unranked file format — Rich Text Format:** 23.50%", block)
+        self.assertIn("**Other 2 languages:** 1.50%", block)
+        self.assertIn("**Languages/formats found:** 18", block)
         self.assertIn("04 Nov 2026, 11:15:20 EET (Kyiv)", block)
+
+    def test_quote_pool_and_rotation(self):
+        quotes = lang.QUOTES.read_text(encoding="utf-8").splitlines()
+        self.assertEqual(len(quotes), 100)
+        self.assertEqual(len(set(quotes)), 100)
+        with tempfile.TemporaryDirectory() as tmp:
+            file = Path(tmp) / "README.md"
+            file.write_text("before\n" + lang.QUOTE_START + "\n" + lang.QUOTE_END +
+                            "\nafter\n", encoding="utf-8")
+            with patch.object(lang, "README", file):
+                lang.update_quote()
+                first = file.read_text(encoding="utf-8")
+                lang.update_quote()
+                second = file.read_text(encoding="utf-8")
+            self.assertNotEqual(first, second)
+            self.assertTrue(second.startswith("before\n"))
+            self.assertTrue(second.endswith("\nafter\n"))
 
     def test_summer_timezone_and_single_language(self):
         block = lang.render(Counter({"C#": 500}), Counter({"C#": 1}), 1, 1, 0, 0,

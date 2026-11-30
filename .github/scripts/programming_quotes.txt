@@ -1,0 +1,100 @@
+Good code makes the next question easier to answer.
+Every abstraction should earn the complexity it introduces.
+A useful error message is a small act of kindness.
+The best debugger starts with a reproducible problem.
+A test is a promise about tomorrow's behavior.
+Code reviews are conversations, not competitions.
+Readable code is a gift to your future self.
+The fastest fix is often a better understanding of the bug.
+A name should explain why a value exists, not just what it contains.
+Good architecture makes change less frightening.
+The smallest useful program is better than the largest unfinished one.
+A working prototype is the beginning of a question, not the end.
+A dependency is a decision you will maintain.
+Make failure understandable before making success spectacular.
+A good interface tells the truth about what it can do.
+The best optimization begins with a measurement.
+A comment should explain the decision that the code cannot.
+Every edge case was once someone's ordinary day.
+The compiler checks syntax; the developer must check intent.
+Debugging is the art of replacing assumptions with evidence.
+A clever solution is only clever if someone else can maintain it.
+Version control is a memory that doesn't rely on memory.
+The best commit tells one coherent story.
+A function should be easy to trust and hard to misuse.
+Make the common path simple and the uncommon path possible.
+A bug report is an invitation to understand another perspective.
+The cost of software includes the cost of changing it.
+The first draft of a solution is a chance to learn.
+A well-chosen invariant can save a thousand defensive checks.
+An API is a conversation between people who may never meet.
+A test suite should make courage cheaper.
+A little duplication is sometimes cheaper than the wrong abstraction.
+Good documentation answers the question just before someone asks it.
+Never mistake fewer lines for less complexity.
+A successful deployment is not the same as a successful product.
+A useful log explains what happened without exposing what should stay private.
+A timeout is a design decision, not an accident.
+A stable system knows how to recover.
+The best cache is the one whose invalidation you understand.
+A retry without a limit is a problem waiting to grow.
+If everything is urgent, nothing has been prioritized.
+A data model is a theory about the world.
+Correctness is a feature that every other feature depends on.
+The best automation removes a recurring decision, not just a recurring click.
+A failing test is useful information, not a personal criticism.
+Separate what changes often from what changes rarely.
+The easier code is to delete, the easier it is to evolve.
+A good boundary protects both sides of an interface.
+Before adding a framework, identify the problem it solves.
+A small experiment can replace a large argument.
+Design for the user who is tired, distracted, or in a hurry.
+Security starts where convenience stops being questioned.
+Permissions should describe needs, not ambitions.
+An empty state is part of the product, not a missing feature.
+The happy path is only one route through the system.
+A useful metric changes a decision.
+Measure latency where people actually experience it.
+A backup is only as useful as its tested restore.
+A database constraint is a rule that doesn't forget.
+A migration is a conversation between yesterday's data and tomorrow's code.
+A queue changes when work happens, not whether work matters.
+Concurrency makes timing part of correctness.
+A race condition is a reminder that the world doesn't execute linearly.
+A clear state transition is better than a mysterious flag.
+Prefer explicit uncertainty to silent guesses.
+A good default makes the safe choice easy.
+The best validation happens before invalid data becomes someone else's problem.
+A great developer learns to ask smaller, sharper questions.
+Teaching code reveals the assumptions that writing code hides.
+A student's question can be the best test of an explanation.
+The first working solution deserves a second look, not immediate worship.
+Programming is a conversation with constraints.
+An elegant algorithm still needs honest input.
+A loop is easier to reason about when its stopping point is clear.
+The right data structure makes the algorithm feel inevitable.
+A benchmark without context is just a number.
+A performance improvement should survive a realistic workload.
+The hardest part of a feature is often deciding what not to build.
+A refactor should preserve behavior while improving understanding.
+A clean diff makes a good review possible.
+Small changes make large systems less risky to maintain.
+A broken build is a shared problem with a shared solution.
+Continuous integration turns surprises into earlier surprises.
+A release should be boring for the people who operate it.
+A rollback plan is part of a deployment plan.
+A monitoring dashboard should lead to an action, not merely a screenshot.
+Good software respects the limits of the machines running it.
+An accessible interface is a better interface.
+A localization bug is still a bug, even if you cannot read it.
+A readable error beats a beautiful crash screen.
+The best tool is the one that removes friction without hiding important details.
+Technical debt is easier to manage when the trade-off is recorded.
+A TODO without context is a puzzle left for a stranger.
+A design document is useful even when the design changes.
+Software evolves through decisions, not through declarations of perfection.
+A good question can save more time than a fast answer.
+Learn the rules well enough to recognize when they no longer fit.
+A program is finished when it serves its purpose, not when it has no possible improvements.
+The best code is the code that helps someone do something worthwhile.
+Keep learning; today's unfamiliar bug is tomorrow's familiar lesson.
