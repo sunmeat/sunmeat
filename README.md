@@ -264,7 +264,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 **Other 2 languages:** 0.00% of detected code.
 **Unranked file format — Rich Text Format:** 39.44% · 1 repositories · 14.55 MiB (included in overall totals, not in the ranking).
 
-**Last successful refresh:** 30 Nov 2026, 13:01:25 UTC · 30 Nov 2026, 15:01:25 EET (Kyiv)
+**Last successful refresh:** 30 Nov 2026, 13:04:34 UTC · 30 Nov 2026, 15:04:34 EET (Kyiv)
 
 <sub>Data: GitHub Linguist /languages API. Percentages use detected file bytes across all detected languages and formats (including unranked RTF), not repository counts, lines written, or time spent. All accessible owned repositories are included, including forks and archived repos. Private repos require a permitted token; only aggregate statistics are exposed. GitHub Linguist can exclude generated and vendor code. Scheduled hourly.</sub>
 <!--END_SECTION:repo-languages-->
@@ -343,7 +343,7 @@ Recently active repos scanned: **1** · With new PRs: **0** · With AI-marked PR
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"Talk is cheap. Show me the code."</i><br/>
-  <sub>— <b>Linus Torvalds</b> · Linux kernel mailing list (2000) · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"The effective exploitation of his powers of abstraction must be regarded as one of the most vital activities of a competent programmer."</i><br/>
+  <sub>— <b>Edsger W. Dijkstra</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
