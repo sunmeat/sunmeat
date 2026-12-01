@@ -244,24 +244,23 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 | # | Language | Share of code | Distribution | Repositories | Detected size |
 |--:|:--|--:|:--|--:|--:|
-| 1 | JavaScript | **12.89%** | ███░░░░░░░░░░░░░░░░░ | 109 | 4.84 MiB |
-| 2 | TypeScript | **11.12%** | ██░░░░░░░░░░░░░░░░░░ | 21 | 4.17 MiB |
-| 3 | Python | **10.37%** | ██░░░░░░░░░░░░░░░░░░ | 44 | 3.89 MiB |
-| 4 | C# | **9.52%** | ██░░░░░░░░░░░░░░░░░░ | 98 | 3.57 MiB |
-| 5 | C++ | **5.43%** | █░░░░░░░░░░░░░░░░░░░ | 49 | 2.04 MiB |
-| 6 | CSS | **5.17%** | █░░░░░░░░░░░░░░░░░░░ | 125 | 1.94 MiB |
-| 7 | HTML | **4.74%** | █░░░░░░░░░░░░░░░░░░░ | 140 | 1.78 MiB |
-| 8 | Java | **1.41%** | ░░░░░░░░░░░░░░░░░░░░ | 21 | 541.62 KiB |
-| 9 | C | **0.32%** | ░░░░░░░░░░░░░░░░░░░░ | 4 | 121.62 KiB |
-| 10 | CMake | **0.09%** | ░░░░░░░░░░░░░░░░░░░░ | 1 | 34.51 KiB |
+| 1 | JavaScript | **21.06%** | ████░░░░░░░░░░░░░░░░ | 109 | 4.84 MiB |
+| 2 | TypeScript | **18.16%** | ████░░░░░░░░░░░░░░░░ | 21 | 4.17 MiB |
+| 3 | Python | **16.94%** | ███░░░░░░░░░░░░░░░░░ | 44 | 3.89 MiB |
+| 4 | C# | **15.55%** | ███░░░░░░░░░░░░░░░░░ | 98 | 3.57 MiB |
+| 5 | C++ | **8.87%** | ██░░░░░░░░░░░░░░░░░░ | 49 | 2.04 MiB |
+| 6 | CSS | **8.44%** | ██░░░░░░░░░░░░░░░░░░ | 125 | 1.94 MiB |
+| 7 | HTML | **7.74%** | ██░░░░░░░░░░░░░░░░░░ | 140 | 1.78 MiB |
+| 8 | Java | **2.30%** | ░░░░░░░░░░░░░░░░░░░░ | 21 | 541.62 KiB |
+| 9 | C | **0.52%** | ░░░░░░░░░░░░░░░░░░░░ | 4 | 121.62 KiB |
+| 10 | CMake | **0.15%** | ░░░░░░░░░░░░░░░░░░░░ | 1 | 34.51 KiB |
 
-**Languages/formats found:** 18 · **Repositories scanned:** 274 (258 with language data, 23 accessible private, 6 forks) · **Detected code:** 37.52 MiB.
-**Other 7 languages:** 0.17% of detected code.
-**Unranked file format — Rich Text Format:** 38.78% · 1 repositories · 14.55 MiB (included in overall totals, not in the ranking).
+**Languages/formats found:** 17 · **Repositories scanned:** 274 (258 with language data, 23 accessible private, 6 forks) · **Detected code:** 22.97 MiB.
+**Other 7 languages:** 0.28% of detected code.
 
-**Last successful refresh:** 01 Dec 2026, 02:20:59 UTC · 01 Dec 2026, 04:20:59 EET (Kyiv)
+**Previous data refresh (shares recalculated approximately from rounded values; exact scan pending):** 01 Dec 2026, 02:20:59 UTC · 01 Dec 2026, 04:20:59 EET (Kyiv)
 
-<sub>Data: GitHub Linguist /languages API. Percentages use detected file bytes across all detected languages and formats (including unranked RTF), not repository counts, lines written, or time spent. All accessible owned repositories are included, including forks and archived repos. Private repos require a permitted token; only aggregate statistics are exposed. GitHub Linguist can exclude generated and vendor code. Scheduled hourly.</sub>
+<sub>Data: GitHub Linguist /languages API. Percentages use detected file bytes across detected languages and formats, excluding Rich Text Format entirely, not repository counts, lines written, or time spent. All accessible owned repositories are included, including forks and archived repos. Private repos require a permitted token; only aggregate statistics are exposed. GitHub Linguist can exclude generated and vendor code. Scheduled hourly.</sub>
 <!--END_SECTION:repo-languages-->
 ---
 
@@ -275,15 +274,15 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 | 🤖 OpenAI Codex | **0** | 0 | 0 | +0 | −0 |
 | 🟠 Claude Code | **0** | 0 | 0 | +0 | −0 |
 | 🟣 GitHub Copilot | **0** | 0 | 0 | +0 | −0 |
-| 🔵 Cursor | **0** | 0 | 0 | +0 | −0 |
-| 💎 Gemini | **0** | 0 | 0 | +0 | −0 |
+| ⚡ Grok Build | **0** | 0 | 0 | +0 | −0 |
+| 💎 Google Antigravity / Gemini | **0** | 0 | 0 | +0 | −0 |
 | 📦 All accessible PR activity | **13** | 46 | — | +920 | −223 |
 
 Recently active repos scanned: **9** · With new PRs: **3** · With AI-marked PRs: **0** · Default-branch commit scans: **8**.
 
 **Last successful data refresh:** 01 Dec 2026, 05:52:40 UTC · 01 Dec 2026, 07:52:40 EET (Kyiv)
 
-<sub>Only PRs opened this week in repositories accessible to the token are counted. AI attribution is conservative: explicit bot/branch/label/PR metadata or commit author, Co-Authored-By and AI-Tool trailers. The PR columns show whole PR totals, not uniquely AI-authored lines. A PR can appear in more than one AI row, and default-branch commits can also be in PRs; columns must not be added together. Default-branch commits use the week's commit timestamps; the auto-updating profile repository is excluded from this separate scan. Local IDE/chat assistance without Git markers cannot be detected, including ordinary claude.ai chats. Use PR labels codex / claude-code / copilot / cursor / gemini, or an AI-Tool: Claude Code (etc.) commit trailer, for reliable attribution. No models, tokens or session time are inferred. Private repository names and content are not displayed.</sub>
+<sub>Only PRs opened this week in repositories accessible to the token are counted. AI attribution is conservative: explicit bot/branch/label/PR metadata or commit author, Co-Authored-By and AI-Tool trailers. The PR columns show whole PR totals, not uniquely AI-authored lines. A PR can appear in more than one AI row, and default-branch commits can also be in PRs; columns must not be added together. Default-branch commits use the week's commit timestamps; the auto-updating profile repository is excluded from this separate scan. Local IDE/chat assistance without Git markers cannot be detected, including ordinary claude.ai chats. Use PR labels codex / claude-code / copilot / grok-build / gemini, or an AI-Tool: Claude Code (etc.) commit trailer, for reliable attribution. No models, tokens or session time are inferred. Private repository names and content are not displayed.</sub>
 <!--END_SECTION:codex-github-->
 
 ## 📊 GitHub Stats

@@ -9,23 +9,30 @@ import repo_languages as lang
 
 
 class RepoLanguageTests(unittest.TestCase):
-    def test_top_ten_and_percentages_include_unranked_rtf(self):
+    def test_top_ten_and_percentages_exclude_rtf(self):
         totals = Counter({f"L{n:02d}": 1000*n for n in range(1, 18)})
         totals["Rich Text Format"] = 47000
         counts = Counter({name: 1 for name in totals})
         block = lang.render(totals, counts, 12, 12, 2, 1,
                             datetime(2026, 11, 4, 9, 15, 20, tzinfo=timezone.utc))
         self.assertIn("**Top 10 languages", block)
-        self.assertIn("| 1 | L17 | **8.50%**", block)
-        self.assertIn("| 10 | L08 | **4.00%**", block)
+        self.assertIn("| 1 | L17 | **11.11%**", block)
+        self.assertIn("| 10 | L08 | **5.23%**", block)
         self.assertNotIn("| L01 |", block)
         self.assertNotIn("| L02 |", block)
         self.assertNotIn("| L07 |", block)
         self.assertNotIn("| Rich Text Format |", block)
-        self.assertIn("**Unranked file format — Rich Text Format:** 23.50%", block)
-        self.assertIn("**Other 7 languages:** 14.00%", block)
-        self.assertIn("**Languages/formats found:** 18", block)
+        self.assertNotIn("Unranked file format", block)
+        self.assertIn("**Other 7 languages:** 18.30%", block)
+        self.assertIn("**Languages/formats found:** 17", block)
         self.assertIn("04 Nov 2026, 11:15:20 EET (Kyiv)", block)
+
+    def test_rtf_only_has_zero_ranked_bytes(self):
+        block = lang.render(Counter({"Rich Text Format": 1000}), Counter({"Rich Text Format": 1}),
+                            1, 1, 0, 0, datetime(2026, 7, 1, tzinfo=timezone.utc))
+        self.assertIn("No language data", block)
+        self.assertIn("**Detected code:** 0 B", block)
+        self.assertIn("**Other 0 languages:** 0.00%", block)
 
     def test_summer_timezone_and_single_language(self):
         block = lang.render(Counter({"C#": 500}), Counter({"C#": 1}), 1, 1, 0, 0,

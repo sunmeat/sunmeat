@@ -22,15 +22,15 @@ AGENTS = {
     "codex": ("🤖 OpenAI Codex", {"codex", "openai codex", "openai-codex", "chatgpt-codex-connector", "codex-cli"}),
     "claude": ("🟠 Claude Code", {"claude", "claude code", "claude-code", "anthropic", "claude-code-action"}),
     "copilot": ("🟣 GitHub Copilot", {"copilot", "github copilot", "github-copilot", "copilot-swe-agent", "copilot-agent", "copilot-coding-agent"}),
-    "cursor": ("🔵 Cursor Agent", {"cursor", "cursoragent", "cursor agent", "cursor-agent", "cursor cloud agent", "cursor-cloud-agent", "cursor-background-agent"}),
-    "google": ("💎 Google Antigravity / Jules / Gemini", {"gemini", "gemini-cli", "gemini cli", "gemini code assist", "gemini-code-assist", "gemini-cli-action", "google-labs-jules", "jules", "google jules", "jules-agent", "antigravity", "google antigravity", "google-antigravity", "antigravity-agent", "google-antigravity-agent"}),
+    "cursor": ("⚡ Grok Build", {"cursor", "cursoragent", "cursor agent", "cursor-agent", "cursor cloud agent", "cursor-cloud-agent", "cursor-background-agent", "grok build", "grok-build", "grok-build-agent", "grok-build-cloud-agent", "grokbuild", "grokbuildagent"}),
+    "google": ("💎 Google Antigravity / Gemini", {"gemini", "gemini-cli", "gemini cli", "gemini code assist", "gemini-code-assist", "gemini-cli-action", "antigravity", "google antigravity", "google-antigravity", "antigravity-agent", "google-antigravity-agent"}),
 }
 EMAILS = {
     "codex": {"codex@openai.com", "codex@users.noreply.github.com"},
     "claude": {"noreply@anthropic.com", "claude@anthropic.com"},
     "copilot": {"copilot@github.com"},
     "cursor": {"cursoragent@cursor.com", "agent@cursor.com"},
-    "google": {"gemini-code-assist@google.com", "gemini-cli@google.com", "jules@google.com"},
+    "google": {"gemini-code-assist@google.com", "gemini-cli@google.com"},
 }
 TRAILER = re.compile(r"(?im)^\s*(co-authored-by|ai-tool|made-with|generated-by|assisted-by|agent):\s*(.+?)\s*$")
 GENERATED = re.compile(r"(?im)^\s*(?:🤖\s*)?(?:generated (?:with|by)|made with|created (?:with|by)|implemented (?:with|by))\s+([^\n]+)")
@@ -38,8 +38,8 @@ PREFIXES = {
     "codex": ("codex/", "openai-codex/"),
     "claude": ("claude/", "claude-code/"),
     "copilot": ("copilot/", "copilot-swe-agent/"),
-    "cursor": ("cursor/", "cursor-agent/", "cursoragent/", "cursor-background-agent/"),
-    "google": ("gemini/", "gemini-cli/", "jules/", "google-labs-jules/", "antigravity/", "google-antigravity/"),
+    "cursor": ("cursor/", "cursor-agent/", "cursoragent/", "cursor-background-agent/", "grok-build/", "grokbuild/", "grok-build-agent/"),
+    "google": ("gemini/", "gemini-cli/", "antigravity/", "google-antigravity/"),
 }
 PROFILE_AUTOMATION = re.compile(r"(?i)(?:update AI coding and GitHub stats|update AI contribution stats|update programming quote|update repo languages|update readme|update metrics|waka readme)")
 UTC = timezone.utc
@@ -154,14 +154,17 @@ def crypt(data, decrypt=False):
 
 def load_state():
     if not STATE.exists():
-        return {"version": 1, "repos": {}, "last_sync": None}
+        return {"version": 2, "repos": {}, "last_sync": None}
     data = STATE.read_bytes()
     if data.startswith(b"Salted__"):
         if not KEY:
             raise RuntimeError("Encrypted history needs the original configured secret; refusing to reset.")
         data = crypt(data, True)
     obj = json.loads(gzip.decompress(data))
-    if obj.get("version") != 1:
+    if obj.get("version") == 1:
+        # The old Google bucket mixed Jules and Gemini; rebuild once to exclude Jules.
+        return {"version": 2, "repos": {}, "last_sync": None}
+    if obj.get("version") != 2:
         raise RuntimeError("Unsupported state version; refusing to reset.")
     return obj
 

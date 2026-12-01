@@ -119,7 +119,7 @@ def size_label(size):
 def render(totals, repo_counts, scanned, nonempty, private, forks, now):
     ordered = sorted(totals.items(), key=lambda item: (-item[1], item[0].casefold()))
     ranked = [(lang, count) for lang, count in ordered if lang != UNRANKED_FORMAT]
-    grand_total = sum(totals.values())
+    grand_total = sum(value for _, value in ranked)
     kyiv = now.astimezone(ZoneInfo("Europe/Kyiv"))
     rows = []
     for n, (lang, count) in enumerate(ranked[:TOP_N], 1):
@@ -131,28 +131,20 @@ def render(totals, repo_counts, scanned, nonempty, private, forks, now):
     if not rows:
         rows.append("| — | No language data | — | — | — | — |")
     other = sum(value for _, value in ranked[TOP_N:])
-    format_notes = []
-    if UNRANKED_FORMAT in totals:
-        size = totals[UNRANKED_FORMAT]
-        percentage = size * 100 / grand_total if grand_total else 0
-        format_notes.append(f"**Unranked file format — Rich Text Format:** {percentage:.2f}% · "
-                            f"{repo_counts[UNRANKED_FORMAT]:,} repositories · {size_label(size)} "
-                            "(included in overall totals, not in the ranking).")
     other_percent = other * 100 / grand_total if grand_total else 0
     return "\n".join([
         f"**Top {TOP_N} languages across all my GitHub repositories**", "",
         "| # | Language | Share of code | Distribution | Repositories | Detected size |",
         "|--:|:--|--:|:--|--:|--:|", *rows, "",
-        f"**Languages/formats found:** {len(ordered):,} · **Repositories scanned:** {scanned:,} "
+        f"**Languages/formats found:** {len(ranked):,} · **Repositories scanned:** {scanned:,} "
         f"({nonempty:,} with language data, {private:,} accessible private, {forks:,} forks) · "
         f"**Detected code:** {size_label(grand_total)}.",
         f"**Other {max(len(ranked)-TOP_N, 0):,} languages:** {other_percent:.2f}% of detected code.",
-        *format_notes,
         "",
         f"**Last successful refresh:** {now:%d %b %Y, %H:%M:%S} UTC · "
         f"{kyiv:%d %b %Y, %H:%M:%S %Z} (Kyiv)", "",
         "<sub>Data: GitHub Linguist /languages API. Percentages use detected file bytes "
-        "across all detected languages and formats (including unranked RTF), not repository counts, lines "
+        "across detected languages and formats, excluding Rich Text Format entirely, not repository counts, lines "
         "written, or time spent. All accessible owned repositories are included, "
         "including forks and archived repos. Private repos require a permitted token; "
         "only aggregate statistics are exposed. GitHub Linguist can exclude generated "

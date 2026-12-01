@@ -8,13 +8,18 @@ class ContributionTests(unittest.TestCase):
     def test_current_and_legacy_identities(self):
         for login, expected in [("cursoragent", "cursor"), ("cursor[bot]", "cursor"),
                                 ("Copilot", "copilot"), ("copilot-swe-agent[bot]", "copilot"),
-                                ("google-labs-jules[bot]", "google"),
+                                ("grok-build[bot]", "cursor"),
+                                ("grokbuildagent", "cursor"),
                                 ("gemini-code-assist[bot]", "google"),
                                 ("chatgpt-codex-connector[bot]", "codex")]:
             self.assertEqual(a.identity(login), {expected})
         self.assertEqual(a.identity(name="Cursor", email="199161495+cursoragent@users.noreply.github.com"), {"cursor"})
         self.assertEqual(a.marker_text("Co-authored-by: Claude Sonnet <noreply@anthropic.com>"), {"claude"})
         self.assertEqual(a.marker_text("Made-with: Google Antigravity"), {"google"})
+        self.assertEqual(a.marker_text("AI-Tool: Grok Build"), {"cursor"})
+        self.assertEqual(a.identity("google-labs-jules[bot]"), set())
+        self.assertEqual(a.pr_agents({"head": {"ref": "jules/fix"}}), set())
+        self.assertEqual(a.pr_agents({"head": {"ref": "grok-build/fix"}}), {"cursor"})
         self.assertEqual(a.marker_text("Compare Cursor and Gemini"), set())
         self.assertEqual(a.pr_agents({"head": {"ref": "feature/codex-documentation"}}), set())
 
