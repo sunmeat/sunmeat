@@ -51,10 +51,11 @@ class ContributionTests(unittest.TestCase):
         self.assertEqual(a.marker_text("See https://claude.ai/code/session_example in documentation"), set())
         self.assertEqual(a.identity(name="Copilot App"), {"copilot"})
 
-    def test_incomplete_scan_never_reports_unverified_zero_as_final(self):
+    def test_incomplete_scan_displays_zero_with_provisional_note(self):
         state = {"repos": {"1": {"commits": {}, "prs": {}}}}
         report = a.render(state, {"1"}, datetime(2026, 12, 1, tzinfo=timezone.utc), "public-only", 0, 0)
-        self.assertIn("**—** / —", report)
+        self.assertIn("**0** / 0", report)
+        self.assertIn("0 means no matching contributions have been found so far", report)
         self.assertIn("Partial results", report)
         self.assertIn("0/1 initialized", report)
 

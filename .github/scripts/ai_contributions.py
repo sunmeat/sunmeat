@@ -461,7 +461,7 @@ def render(state, ids, now, scope, scanned, errors):
     initialized = sum(bool(state["repos"][key].get("checked")) for key in ids)
     partial = initialized < len(ids) or bool(errors) or state.get("last_sync") != state.get("last_partial_sync")
     def count(value):
-        return ("≥ " + f"{value:,}") if partial and value else ("—" if partial else f"{value:,}")
+        return ("≥ " + f"{value:,}") if partial and value else f"{value:,}"
     lines = [
         f"**{week:%d %b} – {now:%d %b %Y} (UTC)** · Week to date (Monday) · **All-time history**",
         "",
@@ -471,7 +471,7 @@ def render(state, ids, now, scope, scanned, errors):
     for key, (title, _) in AGENTS.items():
         w, a = weekly[key], lifetime[key]
         if key in EXCLUDED_PERSONAL_AGENTS:
-            lines.append(f"| {title} | Not used | — | — | — |")
+            lines.append(f"| {title} | Not used | 0 / 0 | 0 / 0 | 0 |")
             continue
         lines.append(f"| {title} | **{count(w['commits'])}** / {count(a['commits'])} | {count(w['opened'])} / {count(a['opened'])} | {count(w['merged'])} / {count(a['merged'])} | {count(a['repos'])} |")
     lines += [
@@ -481,7 +481,7 @@ def render(state, ids, now, scope, scanned, errors):
         f"**Repository coverage:** {initialized:,}/{len(ids):,} initialized · {scanned:,} refreshed this run · {scope}.",
     ]
     if partial:
-        lines.append("**Partial results:** ≥ denotes a verified minimum; — means not yet established, not zero contributions. Repository checkpoints are saved between scheduled runs.")
+        lines.append("**Partial results:** ≥ denotes a verified minimum; 0 means no matching contributions have been found so far and may change as indexing completes. Repository checkpoints are saved between scheduled runs.")
     if EXCLUDED_PERSONAL_AGENTS:
         lines.append("**Personal usage policy:** GitHub Copilot is excluded because the repository owner reports never using it. Repository co-author markers alone do not establish personal usage.")
     if OWNER.casefold() == "sunmeat" and lifetime["codex"]["commits"] < 3:
