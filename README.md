@@ -267,25 +267,24 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 ## 🤖 AI Coding & GitHub Activity
 
 <!--START_SECTION:codex-github-->
-**30 Nov – 01 Dec 2026 (UTC)** · Week to date (Monday) · **Verified historical contributions**
+**30 Nov – 01 Dec 2026 (UTC)** · Week to date (Monday) · **All-time history**
 
-| AI coding agent | Verified commits this week | Verified commits (all time) | Repositories with verified commits |
-|:--|--:|--:|--:|
-| 🤖 OpenAI Codex | **≥ 3** | **≥ 3** | ≥ 2 |
-| 🟠 Claude Code | — | **≥ 28** | ≥ 3 |
-| 🟣 GitHub Copilot | Not used | — | — |
-| ⚡ Grok Build | — | — | — |
-| 💎 Google Antigravity / Gemini | — | — | — |
+| AI coding agent | Marked commits (week / all) | PRs opened (week / all) | PRs merged (week / all) | Repos (all) |
+|:--|--:|--:|--:|--:|
+| 🤖 OpenAI Codex | **≥ 3** / ≥ 3 | — / — | — / — | ≥ 2 |
+| 🟠 Claude Code | **—** / ≥ 34 | — / — | — / — | ≥ 3 |
+| 🟣 GitHub Copilot | Not used | — | — | — |
+| ⚡ Grok Build | **—** / — | — / — | — / — | — |
+| 💎 Google Antigravity / Gemini | **—** / — | — / — | — / — | — |
 
-**Verified Codex activity on 30 Nov:** [Lens — 9b64220](https://github.com/sunmeat/lens/commit/9b64220a2ab315c67e09bf30c1f73f7112ed2c9a) · [Lens — cc8bc74](https://github.com/sunmeat/lens/commit/cc8bc7418c4d7b02d919104fbfe4f87819493d4c) · [Forge — ae66118](https://github.com/sunmeat/forge/commit/ae66118cb816fa540e43fbab03e0585f2e0db6da). GitHub identifies Codex as both author and committer.
+**GitHub activity this week:** 61 default-branch commits · 13 PRs opened · 5 PRs merged.
+**Attribution coverage:** 3 uniquely AI-marked commits (all-time: 37) · 58 default-branch commits without an AI marker (unknown attribution).
+**Repository coverage:** 25/274 initialized · 25 refreshed this run · token-accessible.
+**Partial results:** ≥ denotes a verified minimum; — means not yet established, not zero contributions. Repository checkpoints are saved between scheduled runs.
+**Personal usage policy:** GitHub Copilot is excluded because the repository owner reports never using it. Repository co-author markers alone do not establish personal usage.
+**Initial history scan in progress.**
 
-**Historical Claude evidence:** at least 28 co-authored commits across three repositories, including [this commit](https://github.com/sunmeat/ai/commit/409fa720e49db09ae8d0cf103002b7ad965db06b).
-
-**Personal usage policy:** GitHub Copilot is excluded because the owner reports never using it. Repository co-author markers alone do not establish personal usage.
-
-**Status:** verified minimums from direct history and commit search. Previous all-repository scan covered 274 repositories but failed to publish due to a concurrent README update. The collector now publishes only its own section and saves its checkpoint while preserving other sections.
-
-<sub>≥ = verified minimum; — = not established. Counts are based on explicit Git metadata, not guesses. Scheduled every five minutes.</sub>
+<sub>Evidence: GitHub identities, exact author/co-author emails, explicit AI-Tool/Made-with trailers, agent branches, labels and generation signatures. Commits are deduplicated by repository and SHA, independently of PR counts; multi-agent records can appear in multiple rows. Week uses commit author dates and PR creation/merge dates in UTC. Includes default-branch history and commits from all PR states; pre-fork default-branch history and automated profile refresh commits are excluded. Direct commits on other branches without PRs, unmarked local/chat assistance, review-only bots and actual AI-written line counts cannot be measured here. All-time means observed history, including previously observed commits after a force-push. Private repository details are not displayed. Scheduled every five minutes.</sub>
 <!--END_SECTION:codex-github-->
 
 ## 📊 GitHub Stats
