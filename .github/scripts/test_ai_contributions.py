@@ -43,7 +43,7 @@ class ContributionTests(unittest.TestCase):
             self.assertEqual(stats["copilot"]["commits"], 1)  # raw evidence retained
             self.assertEqual(totals["marked"], 0)
             report = a.render(state, {"1"}, datetime(2026, 12, 1, tzinfo=timezone.utc), "public-only", 1, 0)
-            self.assertIn("GitHub Copilot | Not used |", report)
+            self.assertIn("GitHub Copilot | **0** / 0 |", report)
 
     def test_explicit_session_and_copilot_app(self):
         self.assertEqual(a.marker_text("Claude-Session: https://claude.ai/code/session_example"), {"claude"})

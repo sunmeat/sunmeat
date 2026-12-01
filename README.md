@@ -273,7 +273,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 |:--|--:|--:|--:|--:|
 | 🤖 OpenAI Codex | **≥ 3** / ≥ 3 | 0 / 0 | 0 / 0 | ≥ 2 |
 | 🟠 Claude Code | **0** / ≥ 34 | 0 / 0 | 0 / 0 | ≥ 3 |
-| 🟣 GitHub Copilot | Not used | 0 / 0 | 0 / 0 | 0 |
+| 🟣 GitHub Copilot | **0** / 0 | 0 / 0 | 0 / 0 | 0 |
 | ⚡ Grok Build | **0** / 0 | 0 / 0 | 0 / 0 | 0 |
 | 💎 Google Antigravity | **0** / 0 | 0 / 0 | 0 / 0 | 0 |
 

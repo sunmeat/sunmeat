@@ -471,7 +471,7 @@ def render(state, ids, now, scope, scanned, errors):
     for key, (title, _) in AGENTS.items():
         w, a = weekly[key], lifetime[key]
         if key in EXCLUDED_PERSONAL_AGENTS:
-            lines.append(f"| {title} | Not used | 0 / 0 | 0 / 0 | 0 |")
+            lines.append(f"| {title} | **0** / 0 | 0 / 0 | 0 / 0 | 0 |")
             continue
         lines.append(f"| {title} | **{count(w['commits'])}** / {count(a['commits'])} | {count(w['opened'])} / {count(a['opened'])} | {count(w['merged'])} / {count(a['merged'])} | {count(a['repos'])} |")
     lines += [
