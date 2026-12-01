@@ -269,21 +269,23 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 <!--START_SECTION:codex-github-->
 **30 Nov – 01 Dec 2026 (UTC)** · Week to date (Monday) · **Verified historical contributions**
 
-| AI coding agent | Marked commits this week | Verified commits (all time) | Repositories with verified commits |
+| AI coding agent | Verified commits this week | Verified commits (all time) | Repositories with verified commits |
 |:--|--:|--:|--:|
-| 🤖 OpenAI Codex | Not yet verified | — | — |
-| 🟠 Claude Code | Not yet verified | **≥ 28** | ≥ 3 |
-| 🟣 GitHub Copilot | Not yet verified | **≥ 1** | ≥ 1 |
-| ⚡ Grok Build | Not yet verified | — | — |
-| 💎 Google Antigravity / Gemini | Not yet verified | — | — |
+| 🤖 OpenAI Codex | **≥ 3** | **≥ 3** | ≥ 2 |
+| 🟠 Claude Code | — | **≥ 28** | ≥ 3 |
+| 🟣 GitHub Copilot | Not used | — | — |
+| ⚡ Grok Build | — | — | — |
+| 💎 Google Antigravity / Gemini | — | — | — |
 
-**Historical verification:** GitHub commit search confirms at least 28 Claude co-authored commits and one Copilot co-authored commit. These are verified minimums, not complete totals. Examples: [Claude in ai](https://github.com/sunmeat/ai/commit/409fa720e49db09ae8d0cf103002b7ad965db06b), [Copilot in ai](https://github.com/sunmeat/ai/commit/41c3cf5410caf04b0e08298b43283469cdb3aafc).
+**Verified Codex activity on 30 Nov:** [Lens — 9b64220](https://github.com/sunmeat/lens/commit/9b64220a2ab315c67e09bf30c1f73f7112ed2c9a) · [Lens — cc8bc74](https://github.com/sunmeat/lens/commit/cc8bc7418c4d7b02d919104fbfe4f87819493d4c) · [Forge — ae66118](https://github.com/sunmeat/forge/commit/ae66118cb816fa540e43fbab03e0585f2e0db6da). GitHub identifies Codex as both author and committer.
 
-**Last completed weekly PR snapshot:** 13 PRs · 46 linked commits · 01 Dec 2026, 05:52:40 UTC (old collector).
+**Historical Claude evidence:** at least 28 co-authored commits across three repositories, including [this commit](https://github.com/sunmeat/ai/commit/409fa720e49db09ae8d0cf103002b7ad965db06b).
 
-**Status:** Initial all-repository history indexing is running. Unverified agent attribution is not zero activity. The complete weekly/all-time breakdown will replace this preliminary snapshot after collection. GitHub may record AI-assisted changes under the owner's identity without agent metadata.
+**Personal usage policy:** GitHub Copilot is excluded because the owner reports never using it. Repository co-author markers alone do not establish personal usage.
 
-<sub>Confirmed by commit author/co-author and explicit agent markers; no speculative attribution. Historical figures are minimums from a partial GitHub commit search. Scheduled every five minutes.</sub>
+**Status:** verified minimums from direct history and commit search. Previous all-repository scan covered 274 repositories but failed to publish due to a concurrent README update. The collector now publishes only its own section and saves its checkpoint while preserving other sections.
+
+<sub>≥ = verified minimum; — = not established. Counts are based on explicit Git metadata, not guesses. Scheduled every five minutes.</sub>
 <!--END_SECTION:codex-github-->
 
 ## 📊 GitHub Stats

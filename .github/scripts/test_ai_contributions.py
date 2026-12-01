@@ -23,6 +23,28 @@ class ContributionTests(unittest.TestCase):
         self.assertEqual(a.marker_text("Compare Cursor and Gemini"), set())
         self.assertEqual(a.pr_agents({"head": {"ref": "feature/codex-documentation"}}), set())
 
+    def test_codex_direct_commit_without_trailers_or_pr(self):
+        commit = {"sha": "cc8bc7418c4d7b02d919104fbfe4f87819493d4c",
+                  "author": {"login": "codex"}, "committer": {"login": "codex"},
+                  "commit": {"author": {"name": "Codex", "date": "2026-11-30T14:22:12Z"},
+                             "committer": {"name": "Codex"}, "message": "Add UML exports"}}
+        entry = {"commits": {}, "prs": {}}
+        a.touch_commit(entry, commit, default=True)
+        stats, totals = a.summarize({"repos": {"1": entry}}, {"1"})
+        self.assertEqual(stats["codex"]["commits"], 1)
+        self.assertEqual(totals["marked"], 1)
+
+    def test_owner_excluded_agent_is_not_personal_usage(self):
+        entry = {"commits": {"x": {"date": "2026-11-30T00:00:00Z",
+                                   "agents": ["copilot"], "default": True}}, "prs": {}}
+        state = {"repos": {"1": entry}}
+        with patch.object(a, "EXCLUDED_PERSONAL_AGENTS", {"copilot"}):
+            stats, totals = a.summarize(state, {"1"})
+            self.assertEqual(stats["copilot"]["commits"], 1)  # raw evidence retained
+            self.assertEqual(totals["marked"], 0)
+            report = a.render(state, {"1"}, datetime(2026, 12, 1, tzinfo=timezone.utc), "public-only", 1, 0)
+            self.assertIn("GitHub Copilot | Not used |", report)
+
     def test_explicit_session_and_copilot_app(self):
         self.assertEqual(a.marker_text("Claude-Session: https://claude.ai/code/session_example"), {"claude"})
         self.assertEqual(a.marker_text("Codex-Session: https://chatgpt.com/codex/tasks/example"), {"codex"})

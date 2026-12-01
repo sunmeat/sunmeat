@@ -45,6 +45,8 @@ PREFIXES = {
 PROFILE_AUTOMATION = re.compile(r"(?i)(?:update AI coding and GitHub stats|update AI contribution stats|update programming quote|update repo languages|update readme|update metrics|waka readme)")
 UTC = timezone.utc
 EPOCH = "1970-01-01T00:00:00Z"
+# Owner-confirmed personal usage policy. Keep raw repository evidence in the ledger.
+EXCLUDED_PERSONAL_AGENTS = {"copilot"} if OWNER.casefold() == "sunmeat" else set()
 
 
 def stamp(value):
@@ -297,6 +299,32 @@ def changed_pr_repos(last):
     return None
 
 
+def seed_recent(state, repos, now):
+    """Early direct-history scan; author-filtered API queries can miss Codex."""
+    if state.get("last_sync") or state.get("recent_seed_done"):
+        return
+    cutoff = legacy.beginning_of_week(now)
+    candidates = sorted(
+        (repo for repo in repos if legacy.date(repo.get("pushed_at")) >= cutoff),
+        key=lambda repo: repo.get("pushed_at") or "", reverse=True)
+    completed = True
+    for repo in candidates[:30]:
+        if not repo.get("default_branch"):
+            continue
+        entry = state["repos"].setdefault(str(repo["id"]), {"commits": {}, "prs": {}})
+        since = max(cutoff, legacy.date(repo.get("created_at"))) if repo.get("fork") else cutoff
+        base = f"/repos/{quote(OWNER)}/{quote(repo['name'])}/commits"
+        try:
+            for commit in pages(base, {"sha": repo["default_branch"], "since": stamp(since)}):
+                touch_commit(entry, commit, default=True, profile=repo["name"].casefold() == OWNER.casefold())
+        except legacy.EmptyRepositoryError:
+            continue
+        except RuntimeError:
+            completed = False
+            break
+    state["recent_seed_done"] = completed
+
+
 def seed_search(state, repos):
     """Publish explicitly marked default-branch commits before full history completes."""
     if state.get("search_seed_done"):
@@ -404,9 +432,9 @@ def summarize(state, ids, since=None):
                 continue
             if commit["default"]:
                 totals["default"] += 1
-                if not commit["agents"]:
+                if not (set(commit["agents"]) - EXCLUDED_PERSONAL_AGENTS):
                     totals["unmarked"] += 1
-            if commit["agents"]:
+            if set(commit["agents"]) - EXCLUDED_PERSONAL_AGENTS:
                 totals["marked"] += 1
             for agent in commit["agents"]:
                 stats[agent]["commits"] += 1
@@ -442,6 +470,9 @@ def render(state, ids, now, scope, scanned, errors):
     ]
     for key, (title, _) in AGENTS.items():
         w, a = weekly[key], lifetime[key]
+        if key in EXCLUDED_PERSONAL_AGENTS:
+            lines.append(f"| {title} | Not used | — | — | — |")
+            continue
         lines.append(f"| {title} | **{count(w['commits'])}** / {count(a['commits'])} | {count(w['opened'])} / {count(a['opened'])} | {count(w['merged'])} / {count(a['merged'])} | {count(a['repos'])} |")
     lines += [
         "",
@@ -451,8 +482,10 @@ def render(state, ids, now, scope, scanned, errors):
     ]
     if partial:
         lines.append("**Partial results:** ≥ denotes a verified minimum; — means not yet established, not zero contributions. Repository checkpoints are saved between scheduled runs.")
-    if OWNER.casefold() == "sunmeat" and (lifetime["claude"]["commits"] < 28 or lifetime["copilot"]["commits"] < 1):
-        lines.append("**Independent historical verification (01 Dec 2026):** at least 28 Claude co-authored commits and one Copilot co-authored commit were found by GitHub commit search; these may not yet be indexed in the table. [Claude example](https://github.com/sunmeat/ai/commit/409fa720e49db09ae8d0cf103002b7ad965db06b) · [Copilot example](https://github.com/sunmeat/ai/commit/41c3cf5410caf04b0e08298b43283469cdb3aafc).")
+    if EXCLUDED_PERSONAL_AGENTS:
+        lines.append("**Personal usage policy:** GitHub Copilot is excluded because the repository owner reports never using it. Repository co-author markers alone do not establish personal usage.")
+    if OWNER.casefold() == "sunmeat" and lifetime["codex"]["commits"] < 3:
+        lines.append("**Independently verified Codex history:** at least three commits dated 30 Nov 2026, across [Lens](https://github.com/sunmeat/lens/commits/main/) and [Forge](https://github.com/sunmeat/forge/commit/ae66118cb816fa540e43fbab03e0585f2e0db6da), may not yet be indexed above.")
     if errors:
         lines.append(f"**Incomplete scan:** {errors} repositories could not be refreshed. Counts are provisional; retry on the next scheduled run.")
     if total_all["limited"]:
@@ -472,6 +505,7 @@ def main():
     repos, scope = discover()
     if not repos:
         raise RuntimeError("No repositories discovered; refusing to replace statistics.")
+    seed_recent(state, repos, now)
     seed_search(state, repos)
     ids, scanned, errors, _ = scan(state, repos, now)
     save_state(state)
