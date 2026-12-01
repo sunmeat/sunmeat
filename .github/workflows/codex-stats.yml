@@ -11,6 +11,8 @@ on:
       - '.github/workflows/codex-stats.yml'
       - '.github/scripts/codex_stats.py'
       - '.github/scripts/test_codex_stats.py'
+      - '.github/scripts/ai_contributions.py'
+      - '.github/scripts/test_ai_contributions.py'
 
 permissions:
   contents: write
@@ -31,24 +33,27 @@ jobs:
           persist-credentials: true
 
       - name: Run regression tests
-        run: python3 -m unittest discover -s .github/scripts -p 'test_codex_stats.py'
+        run: |
+          python3 -m unittest discover -s .github/scripts -p 'test_*stats.py'
+          python3 -m unittest discover -s .github/scripts -p 'test_ai_contributions.py'
 
-      - name: Calculate multi-agent PR and default-branch commit statistics
-        run: python3 .github/scripts/codex_stats.py
+      - name: Update incremental AI contribution history
+        run: python3 .github/scripts/ai_contributions.py
         env:
           GH_TOKEN: ${{ secrets.CODEX_STATS_TOKEN || secrets.GH_TOKEN || github.token }}
           CODEX_STATS_OWNER: sunmeat
+          AI_STATE_KEY: ${{ secrets.CODEX_STATS_TOKEN || secrets.GH_TOKEN }}
 
       - name: Commit updated README if needed
         run: |
-          if git diff --quiet -- README.md; then
+          git add README.md .github/ai-contributions-state.bin
+          if git diff --cached --quiet; then
             echo "README is already up to date."
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md
-          git commit -m 'chore: update AI coding and GitHub stats [skip ci]'
+          git commit -m 'chore: update AI contribution stats [skip ci]'
           for attempt in 1 2 3; do
             if git push origin HEAD:main; then
               exit 0
