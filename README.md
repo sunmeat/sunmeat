@@ -338,7 +338,7 @@ Recently active repos scanned: **6** · With new PRs: **0** · With AI-marked PR
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"A computer is a stupid machine with the ability to do incredibly smart things, while computer programmers are smart people with the ability to do incredibly stupid things. They are, in short, a perfect match."</i><br/>
-  <sub>— <b>David Parnas</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"I make mistakes because I’m always operating at my limit. If I only stay in comfortable territory all the time, that’s not so much fun."</i><br/>
+  <sub>— <b>Donald Knuth</b> · Coders at Work · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
