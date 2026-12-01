@@ -267,22 +267,23 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 ## 🤖 AI Coding & GitHub Activity
 
 <!--START_SECTION:codex-github-->
-**30 Nov – 01 Dec 2026 (UTC)** · Week to date (from Monday)
+**30 Nov – 01 Dec 2026 (UTC)** · Week to date (Monday) · **Verified historical contributions**
 
-| AI agent / activity | PRs | Commits in linked PRs | Marked default-branch commits | Lines added (PRs) | Lines removed (PRs) |
-|:--|--:|--:|--:|--:|--:|
-| 🤖 OpenAI Codex | **0** | 0 | 0 | +0 | −0 |
-| 🟠 Claude Code | **0** | 0 | 0 | +0 | −0 |
-| 🟣 GitHub Copilot | **0** | 0 | 0 | +0 | −0 |
-| ⚡ Grok Build | **0** | 0 | 0 | +0 | −0 |
-| 💎 Google Antigravity / Gemini | **0** | 0 | 0 | +0 | −0 |
-| 📦 All accessible PR activity | **13** | 46 | — | +920 | −223 |
+| AI coding agent | Marked commits this week | Verified commits (all time) | Repositories with verified commits |
+|:--|--:|--:|--:|
+| 🤖 OpenAI Codex | Not yet verified | — | — |
+| 🟠 Claude Code | Not yet verified | **≥ 28** | ≥ 3 |
+| 🟣 GitHub Copilot | Not yet verified | **≥ 1** | ≥ 1 |
+| ⚡ Grok Build | Not yet verified | — | — |
+| 💎 Google Antigravity / Gemini | Not yet verified | — | — |
 
-Recently active repos scanned: **9** · With new PRs: **3** · With AI-marked PRs: **0** · Default-branch commit scans: **8**.
+**Historical verification:** GitHub commit search confirms at least 28 Claude co-authored commits and one Copilot co-authored commit. These are verified minimums, not complete totals. Examples: [Claude in ai](https://github.com/sunmeat/ai/commit/409fa720e49db09ae8d0cf103002b7ad965db06b), [Copilot in ai](https://github.com/sunmeat/ai/commit/41c3cf5410caf04b0e08298b43283469cdb3aafc).
 
-**Last successful data refresh:** 01 Dec 2026, 05:52:40 UTC · 01 Dec 2026, 07:52:40 EET (Kyiv)
+**Last completed weekly PR snapshot:** 13 PRs · 46 linked commits · 01 Dec 2026, 05:52:40 UTC (old collector).
 
-<sub>Only PRs opened this week in repositories accessible to the token are counted. AI attribution is conservative: explicit bot/branch/label/PR metadata or commit author, Co-Authored-By and AI-Tool trailers. The PR columns show whole PR totals, not uniquely AI-authored lines. A PR can appear in more than one AI row, and default-branch commits can also be in PRs; columns must not be added together. Default-branch commits use the week's commit timestamps; the auto-updating profile repository is excluded from this separate scan. Local IDE/chat assistance without Git markers cannot be detected, including ordinary claude.ai chats. Use PR labels codex / claude-code / copilot / grok-build / gemini, or an AI-Tool: Claude Code (etc.) commit trailer, for reliable attribution. No models, tokens or session time are inferred. Private repository names and content are not displayed.</sub>
+**Status:** Initial all-repository history indexing is running. Unverified agent attribution is not zero activity. The complete weekly/all-time breakdown will replace this preliminary snapshot after collection. GitHub may record AI-assisted changes under the owner's identity without agent metadata.
+
+<sub>Confirmed by commit author/co-author and explicit agent markers; no speculative attribution. Historical figures are minimums from a partial GitHub commit search. Scheduled every five minutes.</sub>
 <!--END_SECTION:codex-github-->
 
 ## 📊 GitHub Stats
