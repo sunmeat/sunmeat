@@ -339,7 +339,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"I make mistakes because I’m always operating at my limit. If I only stay in comfortable territory all the time, that’s not so much fun."</i><br/>
-  <sub>— <b>Donald Knuth</b> · Coders at Work · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"Good architecture is necessary to give programs enough structure to be able to grow large without collapsing into a puddle of confusion."</i><br/>
+  <sub>— <b>Douglas Crockford</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
