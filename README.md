@@ -275,7 +275,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 | 🟠 Claude Code | **—** / ≥ 34 | — / — | — / — | ≥ 3 |
 | 🟣 GitHub Copilot | Not used | — | — | — |
 | ⚡ Grok Build | **—** / — | — / — | — / — | — |
-| 💎 Google Antigravity / Gemini | **—** / — | — / — | — / — | — |
+| 💎 Google Antigravity | **—** / — | — / — | — / — | — |
 
 **GitHub activity this week:** 61 default-branch commits · 13 PRs opened · 5 PRs merged.
 **Attribution coverage:** 3 uniquely AI-marked commits (all-time: 37) · 58 default-branch commits without an AI marker (unknown attribution).

@@ -24,7 +24,7 @@ AGENTS = {
     "claude": ("🟠 Claude Code", {"claude", "claude code", "claude-code", "anthropic", "claude-code-action"}),
     "copilot": ("🟣 GitHub Copilot", {"copilot", "github copilot", "github-copilot", "copilot-swe-agent", "copilot-agent", "copilot-coding-agent", "copilot app"}),
     "cursor": ("⚡ Grok Build", {"cursor", "cursoragent", "cursor agent", "cursor-agent", "cursor cloud agent", "cursor-cloud-agent", "cursor-background-agent", "grok build", "grok-build", "grok-build-agent", "grok-build-cloud-agent", "grokbuild", "grokbuildagent"}),
-    "google": ("💎 Google Antigravity / Gemini", {"gemini", "gemini-cli", "gemini cli", "gemini code assist", "gemini-code-assist", "gemini-cli-action", "antigravity", "google antigravity", "google-antigravity", "antigravity-agent", "google-antigravity-agent"}),
+    "google": ("💎 Google Antigravity", {"gemini", "gemini-cli", "gemini cli", "gemini code assist", "gemini-code-assist", "gemini-cli-action", "antigravity", "google antigravity", "google-antigravity", "antigravity-agent", "google-antigravity-agent"}),
 }
 EMAILS = {
     "codex": {"codex@openai.com", "codex@users.noreply.github.com"},
