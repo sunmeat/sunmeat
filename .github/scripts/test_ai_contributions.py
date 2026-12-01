@@ -23,6 +23,19 @@ class ContributionTests(unittest.TestCase):
         self.assertEqual(a.marker_text("Compare Cursor and Gemini"), set())
         self.assertEqual(a.pr_agents({"head": {"ref": "feature/codex-documentation"}}), set())
 
+    def test_explicit_session_and_copilot_app(self):
+        self.assertEqual(a.marker_text("Claude-Session: https://claude.ai/code/session_example"), {"claude"})
+        self.assertEqual(a.marker_text("Codex-Session: https://chatgpt.com/codex/tasks/example"), {"codex"})
+        self.assertEqual(a.marker_text("See https://claude.ai/code/session_example in documentation"), set())
+        self.assertEqual(a.identity(name="Copilot App"), {"copilot"})
+
+    def test_incomplete_scan_never_reports_unverified_zero_as_final(self):
+        state = {"repos": {"1": {"commits": {}, "prs": {}}}}
+        report = a.render(state, {"1"}, datetime(2026, 12, 1, tzinfo=timezone.utc), "public-only", 0, 0)
+        self.assertIn("**—** / —", report)
+        self.assertIn("Partial results", report)
+        self.assertIn("0/1 initialized", report)
+
     def test_dedup_and_week_boundaries(self):
         entry = {"commits": {}, "prs": {}}
         commit = {"sha": "abc", "commit": {"author": {"date": "2026-12-01T00:00:00Z"},
