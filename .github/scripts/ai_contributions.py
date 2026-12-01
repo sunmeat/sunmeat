@@ -349,7 +349,9 @@ def scan(state, repos, now):
     started = time.monotonic()
     # Active repositories first; publish useful partial results and persist progress
     # instead of keeping the profile stale until hundreds of histories finish.
-    ordered = sorted(repos, key=lambda repo: repo.get("pushed_at") or "", reverse=True)
+    ordered = sorted(repos, key=lambda repo: (
+        not bool(state["repos"][str(repo["id"])].get("checked")),
+        repo.get("pushed_at") or ""), reverse=True)
     for repo in ordered:
         key = str(repo["id"])
         name = repo["name"]
@@ -359,7 +361,10 @@ def scan(state, repos, now):
         previous = entry.get("checked")
         pushed = repo.get("pushed_at")
         needs_commits = not previous or entry.get("pushed") != pushed or entry.get("branch") != repo.get("default_branch")
-        needs_prs = (not previous or needs_commits or changed is None or name.lower() in changed
+        # Search outages must not starve the initial queue or repeatedly refresh
+        # the same repositories; fall back to a rolling hourly PR check.
+        fallback_due = changed is None and previous and legacy.date(previous) < now - timedelta(hours=1)
+        needs_prs = (not previous or needs_commits or fallback_due or name.lower() in (changed or set())
                      or entry.get("updated") != repo.get("updated_at"))
         if not needs_commits and not needs_prs:
             continue
