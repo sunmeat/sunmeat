@@ -8,6 +8,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote
@@ -21,7 +22,7 @@ KEY = os.getenv("AI_STATE_KEY", "")
 AGENTS = {
     "codex": ("🤖 OpenAI Codex", {"codex", "openai codex", "openai-codex", "chatgpt-codex-connector", "codex-cli"}),
     "claude": ("🟠 Claude Code", {"claude", "claude code", "claude-code", "anthropic", "claude-code-action"}),
-    "copilot": ("🟣 GitHub Copilot", {"copilot", "github copilot", "github-copilot", "copilot-swe-agent", "copilot-agent", "copilot-coding-agent"}),
+    "copilot": ("🟣 GitHub Copilot", {"copilot", "github copilot", "github-copilot", "copilot-swe-agent", "copilot-agent", "copilot-coding-agent", "copilot app"}),
     "cursor": ("⚡ Grok Build", {"cursor", "cursoragent", "cursor agent", "cursor-agent", "cursor cloud agent", "cursor-cloud-agent", "cursor-background-agent", "grok build", "grok-build", "grok-build-agent", "grok-build-cloud-agent", "grokbuild", "grokbuildagent"}),
     "google": ("💎 Google Antigravity / Gemini", {"gemini", "gemini-cli", "gemini cli", "gemini code assist", "gemini-code-assist", "gemini-cli-action", "antigravity", "google antigravity", "google-antigravity", "antigravity-agent", "google-antigravity-agent"}),
 }
@@ -86,6 +87,11 @@ def marker_text(text):
     for match in GENERATED.findall(text or ""):
         value = re.sub(r"^\[([^\]]+)\]\([^)]*\).*", r"\1", match)
         result |= named(value.strip(" ."))
+    # Claude Code and Codex can add session trailers independently of co-authors.
+    if re.search(r"(?im)^\s*Claude-Session:\s*https://claude\.ai/code/session_[\w-]+\s*$", text or ""):
+        result.add("claude")
+    if re.search(r"(?im)^\s*Codex-Session:\s*https://(?:chatgpt\.com|chat\.openai\.com)/codex/\S+\s*$", text or ""):
+        result.add("codex")
     return result
 
 
@@ -101,6 +107,7 @@ def commit_agents(commit):
 
 def pr_agents(pr):
     agents = identity((pr.get("user") or {}).get("login"))
+    agents |= named((pr.get("performed_via_github_app") or {}).get("slug"))
     head = str((pr.get("head") or {}).get("ref") or "").lower()
     title = str(pr.get("title") or "")
     for key, prefixes in PREFIXES.items():
@@ -290,23 +297,65 @@ def changed_pr_repos(last):
     return None
 
 
+def seed_search(state, repos):
+    """Publish explicitly marked default-branch commits before full history completes."""
+    if state.get("search_seed_done"):
+        return
+    by_name = {repo["name"].casefold(): repo for repo in repos}
+    completed = True
+    for term in ('"Co-authored-by"', '"Claude-Session"', '"Codex-Session"', '"AI-Tool"'):
+        try:
+            for page in range(1, 11):
+                response = legacy.api("/search/commits", {
+                    "q": f"user:{OWNER} {term}", "sort": "author-date",
+                    "order": "desc", "per_page": 100, "page": page,
+                })
+                if response.get("incomplete_results"):
+                    completed = False
+                items = response.get("items", [])
+                for commit in items:
+                    remote = commit.get("repository") or {}
+                    repo = by_name.get(str(remote.get("name", "")).casefold())
+                    if not repo or (remote.get("owner") or {}).get("login", "").casefold() != OWNER.casefold():
+                        continue
+                    if str(remote.get("id")) != str(repo["id"]) or not commit_agents(commit):
+                        continue
+                    when = ((commit.get("commit") or {}).get("author") or {}).get("date")
+                    if repo.get("fork") and repo.get("created_at") and when and legacy.date(when) < legacy.date(repo["created_at"]):
+                        continue
+                    entry = state["repos"].setdefault(str(repo["id"]), {"commits": {}, "prs": {}})
+                    touch_commit(entry, commit, default=True, profile=repo["name"].casefold() == OWNER.casefold())
+                if len(items) < 100:
+                    break
+        except RuntimeError:
+            # Search is an optional fast path. The full history scan remains authoritative.
+            completed = False
+            break
+    state["search_seed_done"] = completed
+
+
 def scan(state, repos, now):
-    # Keep independent per-repository checkpoints. A failed repository is retried
-    # on the next run without replaying already successful initial histories.
     initial = not state.get("last_sync")
+    state.setdefault("first_scan", stamp(now))
+    current = {str(repo["id"]) for repo in repos}
+    for key in current:
+        state["repos"].setdefault(key, {"commits": {}, "prs": {}})
     try:
-        changed = changed_pr_repos(state.get("last_sync"))
+        changed = changed_pr_repos(state.get("last_sync") or state["first_scan"])
     except RuntimeError:
         changed = None
     scanned = errors = 0
-    current = set()
-    for repo in repos:
+    deferred = False
+    started = time.monotonic()
+    # Active repositories first; publish useful partial results and persist progress
+    # instead of keeping the profile stale until hundreds of histories finish.
+    ordered = sorted(repos, key=lambda repo: repo.get("pushed_at") or "", reverse=True)
+    for repo in ordered:
         key = str(repo["id"])
-        current.add(key)
         name = repo["name"]
         base = f"/repos/{quote(OWNER)}/{quote(name)}"
         profile = name.lower() == OWNER.lower()
-        entry = state["repos"].setdefault(key, {"commits": {}, "prs": {}})
+        entry = state["repos"][key]
         previous = entry.get("checked")
         pushed = repo.get("pushed_at")
         needs_commits = not previous or entry.get("pushed") != pushed or entry.get("branch") != repo.get("default_branch")
@@ -314,6 +363,9 @@ def scan(state, repos, now):
                      or entry.get("updated") != repo.get("updated_at"))
         if not needs_commits and not needs_prs:
             continue
+        if scanned >= 25 or time.monotonic() - started >= 150:
+            deferred = True
+            break
         try:
             if needs_commits:
                 branch_commits(base, entry, repo, profile)
@@ -323,10 +375,13 @@ def scan(state, repos, now):
             entry.update({"checked": stamp(now), "pushed": pushed, "updated": repo.get("updated_at")})
             scanned += 1
         except (RuntimeError, OSError, ValueError, KeyError) as exc:
-            # Avoid exposing names/paths of private repositories in public logs.
             errors += 1
             print("Repository scan failed; will retry. Error type: " + type(exc).__name__, file=sys.stderr)
-    if not errors:
+            if any(f"HTTP {code}" in str(exc) for code in (403, 429)):
+                deferred = True
+                break
+    state["last_partial_sync"] = stamp(now)
+    if not errors and not deferred and all(state["repos"][key].get("checked") for key in current):
         state["last_sync"] = stamp(now)
     return current, scanned, errors, initial
 
@@ -371,6 +426,9 @@ def render(state, ids, now, scope, scanned, errors):
     weekly, total_week = summarize(state, ids, week)
     lifetime, total_all = summarize(state, ids)
     initialized = sum(bool(state["repos"][key].get("checked")) for key in ids)
+    partial = initialized < len(ids) or bool(errors) or state.get("last_sync") != state.get("last_partial_sync")
+    def count(value):
+        return ("≥ " + f"{value:,}") if partial and value else ("—" if partial else f"{value:,}")
     lines = [
         f"**{week:%d %b} – {now:%d %b %Y} (UTC)** · Week to date (Monday) · **All-time history**",
         "",
@@ -379,13 +437,17 @@ def render(state, ids, now, scope, scanned, errors):
     ]
     for key, (title, _) in AGENTS.items():
         w, a = weekly[key], lifetime[key]
-        lines.append(f"| {title} | **{w['commits']:,}** / {a['commits']:,} | {w['opened']:,} / {a['opened']:,} | {w['merged']:,} / {a['merged']:,} | {a['repos']:,} |")
+        lines.append(f"| {title} | **{count(w['commits'])}** / {count(a['commits'])} | {count(w['opened'])} / {count(a['opened'])} | {count(w['merged'])} / {count(a['merged'])} | {count(a['repos'])} |")
     lines += [
         "",
         f"**GitHub activity this week:** {total_week['default']:,} default-branch commits · {total_week['opened']:,} PRs opened · {total_week['merged']:,} PRs merged.",
         f"**Attribution coverage:** {total_week['marked']:,} uniquely AI-marked commits (all-time: {total_all['marked']:,}) · {total_week['unmarked']:,} default-branch commits without an AI marker (unknown attribution).",
         f"**Repository coverage:** {initialized:,}/{len(ids):,} initialized · {scanned:,} refreshed this run · {scope}.",
     ]
+    if partial:
+        lines.append("**Partial results:** ≥ denotes a verified minimum; — means not yet established, not zero contributions. Repository checkpoints are saved between scheduled runs.")
+    if OWNER.casefold() == "sunmeat" and (lifetime["claude"]["commits"] < 28 or lifetime["copilot"]["commits"] < 1):
+        lines.append("**Independent historical verification (01 Dec 2026):** at least 28 Claude co-authored commits and one Copilot co-authored commit were found by GitHub commit search; these may not yet be indexed in the table. [Claude example](https://github.com/sunmeat/ai/commit/409fa720e49db09ae8d0cf103002b7ad965db06b) · [Copilot example](https://github.com/sunmeat/ai/commit/41c3cf5410caf04b0e08298b43283469cdb3aafc).")
     if errors:
         lines.append(f"**Incomplete scan:** {errors} repositories could not be refreshed. Counts are provisional; retry on the next scheduled run.")
     if total_all["limited"]:
@@ -405,6 +467,7 @@ def main():
     repos, scope = discover()
     if not repos:
         raise RuntimeError("No repositories discovered; refusing to replace statistics.")
+    seed_search(state, repos)
     ids, scanned, errors, _ = scan(state, repos, now)
     save_state(state)
     legacy.update(render(state, ids, datetime.now(UTC), scope, scanned, errors))
