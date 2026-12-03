@@ -267,7 +267,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 ## 🤖 AI Coding & GitHub Activity
 
 <!--START_SECTION:codex-github-->
-**30 Nov – 02 Dec 2026 (UTC)** · Week to date (Monday) · **All-time history**
+**30 Nov – 03 Dec 2026 (UTC)** · Week to date (Monday) · **All-time history**
 
 | AI coding agent | Marked commits (week / all) | PRs opened (week / all) | PRs merged (week / all) | Repos (all) |
 |:--|--:|--:|--:|--:|
@@ -277,9 +277,9 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 | ⚡ Grok Build | **0** / 0 | 0 / 0 | 0 / 0 | 0 |
 | 💎 Google Antigravity | **0** / 0 | 0 / 0 | 0 / 0 | 0 |
 
-**GitHub activity this week:** 73 default-branch commits · 13 PRs opened · 5 PRs merged.
-**Attribution coverage:** 3 uniquely AI-marked commits (all-time: 37) · 70 default-branch commits without an AI marker (unknown attribution).
-**Repository coverage:** 125/274 initialized · 25 refreshed this run · token-accessible.
+**GitHub activity this week:** 104 default-branch commits · 13 PRs opened · 5 PRs merged.
+**Attribution coverage:** 3 uniquely AI-marked commits (all-time: 37) · 101 default-branch commits without an AI marker (unknown attribution).
+**Repository coverage:** 150/277 initialized · 25 refreshed this run · token-accessible.
 **Partial results:** ≥ denotes a verified minimum; 0 means no matching contributions have been found so far and may change as indexing completes. Repository checkpoints are saved between scheduled runs.
 **Personal usage policy:** GitHub Copilot is excluded because the repository owner reports never using it. Repository co-author markers alone do not establish personal usage.
 **Initial history scan in progress.**
