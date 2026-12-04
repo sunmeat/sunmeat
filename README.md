@@ -267,24 +267,20 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 ## 🤖 AI Coding & GitHub Activity
 
 <!--START_SECTION:codex-github-->
-**30 Nov – 03 Dec 2026 (UTC)** · Week to date (Monday) · **All-time history**
+**30 Nov – 04 Dec 2026 (UTC)** · Week to date (Monday) · **All-time history**
 
 | AI coding agent | Marked commits (week / all) | PRs opened (week / all) | PRs merged (week / all) | Repos (all) |
 |:--|--:|--:|--:|--:|
-| 🤖 OpenAI Codex | **≥ 3** / ≥ 3 | 0 / 0 | 0 / 0 | ≥ 2 |
+| 🤖 OpenAI Codex | **≥ 5** / ≥ 5 | 0 / 0 | 0 / 0 | ≥ 3 |
 | 🟠 Claude Code | **0** / ≥ 34 | 0 / 0 | 0 / 0 | ≥ 3 |
-| 🟣 GitHub Copilot | **0** / 0 | 0 / 0 | 0 / 0 | 0 |
-| ⚡ Grok Build | **0** / 0 | 0 / 0 | 0 / 0 | 0 |
+| 🟣 GitHub Copilot | **≥ 10** / ≥ 11 | 0 / 0 | 0 / 0 | ≥ 3 |
 | 💎 Google Antigravity | **0** / 0 | 0 / 0 | 0 / 0 | 0 |
+| ⚡ Grok Build | **0** / 0 | 0 / 0 | 0 / 0 | 0 |
 
-**GitHub activity this week:** 104 default-branch commits · 13 PRs opened · 5 PRs merged.
-**Attribution coverage:** 3 uniquely AI-marked commits (all-time: 37) · 101 default-branch commits without an AI marker (unknown attribution).
-**Repository coverage:** 150/277 initialized · 25 refreshed this run · token-accessible.
-**Partial results:** ≥ denotes a verified minimum; 0 means no matching contributions have been found so far and may change as indexing completes. Repository checkpoints are saved between scheduled runs.
-**Personal usage policy:** GitHub Copilot is excluded because the repository owner reports never using it. Repository co-author markers alone do not establish personal usage.
-**Initial history scan in progress.**
+**GitHub activity this week:** 107 default-branch commits · 13 PRs opened · 5 PRs merged.
+History scan in progress (175/277 repositories). Counts are provisional.
 
-<sub>Evidence: GitHub identities, exact author/co-author emails, explicit AI-Tool/Made-with trailers, agent branches, labels and generation signatures. Commits are deduplicated by repository and SHA, independently of PR counts; multi-agent records can appear in multiple rows. Week uses commit author dates and PR creation/merge dates in UTC. Includes default-branch history and commits from all PR states; pre-fork default-branch history and automated profile refresh commits are excluded. Direct commits on other branches without PRs, unmarked local/chat assistance, review-only bots and actual AI-written line counts cannot be measured here. All-time means observed history, including previously observed commits after a force-push. Private repository details are not displayed. Scheduled every five minutes.</sub>
+**Last updated:** 04 Dec 2026, 09:30 (Kyiv)
 <!--END_SECTION:codex-github-->
 
 ## 📊 GitHub Stats
