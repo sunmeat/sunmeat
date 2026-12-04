@@ -271,14 +271,13 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 | AI coding agent | Marked commits (week / all) | PRs opened (week / all) | PRs merged (week / all) | Repos (all) |
 |:--|--:|--:|--:|--:|
-| 🤖 OpenAI Codex | **≥ 5** / ≥ 5 | 0 / 0 | 0 / 0 | ≥ 3 |
-| 🟠 Claude Code | **0** / ≥ 34 | 0 / 0 | 0 / 0 | ≥ 3 |
-| 🟣 GitHub Copilot | **≥ 10** / ≥ 11 | 0 / 0 | 0 / 0 | ≥ 3 |
+| 🤖 OpenAI Codex | **8** / 8 | 5 / 5 | 5 / 5 | 3 |
+| 🟠 Claude Code | **0** / 34 | 0 / 0 | 0 / 0 | 3 |
+| 🟣 GitHub Copilot | **12** / 13 | 2 / 2 | 0 / 0 | 3 |
 | 💎 Google Antigravity | **0** / 0 | 0 / 0 | 0 / 0 | 0 |
 | ⚡ Grok Build | **0** / 0 | 0 / 0 | 0 / 0 | 0 |
 
-**GitHub activity this week:** 107 default-branch commits · 13 PRs opened · 5 PRs merged.
-History scan in progress (275/277 repositories). Counts are provisional.
+**GitHub activity this week:** 260 default-branch commits · 26 PRs opened · 16 PRs merged.
 
 **Last updated:** 04 Dec 2026, 09:36 (Kyiv)
 <!--END_SECTION:codex-github-->
