@@ -34,16 +34,23 @@ class ContributionTests(unittest.TestCase):
         self.assertEqual(stats["codex"]["commits"], 1)
         self.assertEqual(totals["marked"], 1)
 
-    def test_owner_excluded_agent_is_not_personal_usage(self):
-        entry = {"commits": {"x": {"date": "2026-11-30T00:00:00Z",
-                                   "agents": ["copilot"], "default": True}}, "prs": {}}
+    def test_copilot_evidence_is_counted(self):
+        entry = {"commits": {}, "prs": {}}
+        a.touch_commit(entry, {"sha": "x", "commit": {
+            "author": {"date": "2026-11-30T00:00:00Z"},
+            "message": "Fix navigation\n\nCo-authored-by: Copilot <copilot@github.com>",
+        }}, default=True)
+        entry["checked"] = "2026-12-01T00:00:00Z"
         state = {"repos": {"1": entry}}
-        with patch.object(a, "EXCLUDED_PERSONAL_AGENTS", {"copilot"}):
-            stats, totals = a.summarize(state, {"1"})
-            self.assertEqual(stats["copilot"]["commits"], 1)  # raw evidence retained
-            self.assertEqual(totals["marked"], 0)
-            report = a.render(state, {"1"}, datetime(2026, 12, 1, tzinfo=timezone.utc), "public-only", 1, 0)
-            self.assertIn("GitHub Copilot | **0** / 0 |", report)
+        stats, totals = a.summarize(state, {"1"})
+        self.assertEqual(stats["copilot"]["commits"], 1)
+        self.assertEqual(totals["marked"], 1)
+        self.assertEqual(totals["unmarked"], 0)
+
+        report = a.render(state, {"1"}, datetime(2026, 12, 1, tzinfo=timezone.utc), 0)
+        self.assertIn("GitHub Copilot | **1** / 1 |", report)
+        self.assertLess(report.index("GitHub Copilot"), report.index("Google Antigravity"))
+        self.assertLess(report.index("Google Antigravity"), report.index("Grok Build"))
 
     def test_explicit_session_and_copilot_app(self):
         self.assertEqual(a.marker_text("Claude-Session: https://claude.ai/code/session_example"), {"claude"})
@@ -53,11 +60,10 @@ class ContributionTests(unittest.TestCase):
 
     def test_incomplete_scan_displays_zero_with_provisional_note(self):
         state = {"repos": {"1": {"commits": {}, "prs": {}}}}
-        report = a.render(state, {"1"}, datetime(2026, 12, 1, tzinfo=timezone.utc), "public-only", 0, 0)
+        report = a.render(state, {"1"}, datetime(2026, 12, 1, tzinfo=timezone.utc), 0)
         self.assertIn("**0** / 0", report)
-        self.assertIn("0 means no matching contributions have been found so far", report)
-        self.assertIn("Partial results", report)
-        self.assertIn("0/1 initialized", report)
+        self.assertIn("History scan in progress (0/1 repositories). Counts are provisional.", report)
+        self.assertIn("**Last updated:** 01 Dec 2026, 02:00 (Kyiv)", report)
 
     def test_dedup_and_week_boundaries(self):
         entry = {"commits": {}, "prs": {}}

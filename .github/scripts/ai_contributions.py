@@ -23,8 +23,8 @@ AGENTS = {
     "codex": ("🤖 OpenAI Codex", {"codex", "openai codex", "openai-codex", "chatgpt-codex-connector", "codex-cli"}),
     "claude": ("🟠 Claude Code", {"claude", "claude code", "claude-code", "anthropic", "claude-code-action"}),
     "copilot": ("🟣 GitHub Copilot", {"copilot", "github copilot", "github-copilot", "copilot-swe-agent", "copilot-agent", "copilot-coding-agent", "copilot app"}),
-    "cursor": ("⚡ Grok Build", {"cursor", "cursoragent", "cursor agent", "cursor-agent", "cursor cloud agent", "cursor-cloud-agent", "cursor-background-agent", "grok build", "grok-build", "grok-build-agent", "grok-build-cloud-agent", "grokbuild", "grokbuildagent"}),
     "google": ("💎 Google Antigravity", {"gemini", "gemini-cli", "gemini cli", "gemini code assist", "gemini-code-assist", "gemini-cli-action", "antigravity", "google antigravity", "google-antigravity", "antigravity-agent", "google-antigravity-agent"}),
+    "cursor": ("⚡ Grok Build", {"cursor", "cursoragent", "cursor agent", "cursor-agent", "cursor cloud agent", "cursor-cloud-agent", "cursor-background-agent", "grok build", "grok-build", "grok-build-agent", "grok-build-cloud-agent", "grokbuild", "grokbuildagent"}),
 }
 EMAILS = {
     "codex": {"codex@openai.com", "codex@users.noreply.github.com"},
@@ -45,8 +45,6 @@ PREFIXES = {
 PROFILE_AUTOMATION = re.compile(r"(?i)(?:update AI coding and GitHub stats|update AI contribution stats|update programming quote|update repo languages|update readme|update metrics|waka readme)")
 UTC = timezone.utc
 EPOCH = "1970-01-01T00:00:00Z"
-# Owner-confirmed personal usage policy. Keep raw repository evidence in the ledger.
-EXCLUDED_PERSONAL_AGENTS = {"copilot"} if OWNER.casefold() == "sunmeat" else set()
 
 
 def stamp(value):
@@ -327,11 +325,11 @@ def seed_recent(state, repos, now):
 
 def seed_search(state, repos):
     """Publish explicitly marked default-branch commits before full history completes."""
-    if state.get("search_seed_done"):
+    if state.get("search_seed_v2_done"):
         return
     by_name = {repo["name"].casefold(): repo for repo in repos}
     completed = True
-    for term in ('"Co-authored-by"', '"Claude-Session"', '"Codex-Session"', '"AI-Tool"'):
+    for term in ('"Co-authored-by"', '"Claude-Session"', '"Codex-Session"', '"AI-Tool"', '"Copilot"'):
         try:
             for page in range(1, 11):
                 response = legacy.api("/search/commits", {
@@ -359,7 +357,7 @@ def seed_search(state, repos):
             # Search is an optional fast path. The full history scan remains authoritative.
             completed = False
             break
-    state["search_seed_done"] = completed
+    state["search_seed_v2_done"] = completed
 
 
 def scan(state, repos, now):
@@ -432,9 +430,9 @@ def summarize(state, ids, since=None):
                 continue
             if commit["default"]:
                 totals["default"] += 1
-                if not (set(commit["agents"]) - EXCLUDED_PERSONAL_AGENTS):
+                if not commit["agents"]:
                     totals["unmarked"] += 1
-            if set(commit["agents"]) - EXCLUDED_PERSONAL_AGENTS:
+            if commit["agents"]:
                 totals["marked"] += 1
             for agent in commit["agents"]:
                 stats[agent]["commits"] += 1
@@ -454,10 +452,10 @@ def summarize(state, ids, since=None):
     return stats, totals
 
 
-def render(state, ids, now, scope, scanned, errors):
+def render(state, ids, now, errors):
     week = legacy.beginning_of_week(now)
     weekly, total_week = summarize(state, ids, week)
-    lifetime, total_all = summarize(state, ids)
+    lifetime, _ = summarize(state, ids)
     initialized = sum(bool(state["repos"][key].get("checked")) for key in ids)
     partial = initialized < len(ids) or bool(errors) or state.get("last_sync") != state.get("last_partial_sync")
     def count(value):
@@ -470,46 +468,29 @@ def render(state, ids, now, scope, scanned, errors):
     ]
     for key, (title, _) in AGENTS.items():
         w, a = weekly[key], lifetime[key]
-        if key in EXCLUDED_PERSONAL_AGENTS:
-            lines.append(f"| {title} | **0** / 0 | 0 / 0 | 0 / 0 | 0 |")
-            continue
         lines.append(f"| {title} | **{count(w['commits'])}** / {count(a['commits'])} | {count(w['opened'])} / {count(a['opened'])} | {count(w['merged'])} / {count(a['merged'])} | {count(a['repos'])} |")
     lines += [
         "",
         f"**GitHub activity this week:** {total_week['default']:,} default-branch commits · {total_week['opened']:,} PRs opened · {total_week['merged']:,} PRs merged.",
-        f"**Attribution coverage:** {total_week['marked']:,} uniquely AI-marked commits (all-time: {total_all['marked']:,}) · {total_week['unmarked']:,} default-branch commits without an AI marker (unknown attribution).",
-        f"**Repository coverage:** {initialized:,}/{len(ids):,} initialized · {scanned:,} refreshed this run · {scope}.",
     ]
     if partial:
-        lines.append("**Partial results:** ≥ denotes a verified minimum; 0 means no matching contributions have been found so far and may change as indexing completes. Repository checkpoints are saved between scheduled runs.")
-    if EXCLUDED_PERSONAL_AGENTS:
-        lines.append("**Personal usage policy:** GitHub Copilot is excluded because the repository owner reports never using it. Repository co-author markers alone do not establish personal usage.")
-    if OWNER.casefold() == "sunmeat" and lifetime["codex"]["commits"] < 3:
-        lines.append("**Independently verified Codex history:** at least three commits dated 30 Nov 2026, across [Lens](https://github.com/sunmeat/lens/commits/main/) and [Forge](https://github.com/sunmeat/forge/commit/ae66118cb816fa540e43fbab03e0585f2e0db6da), may not yet be indexed above.")
-    if errors:
-        lines.append(f"**Incomplete scan:** {errors} repositories could not be refreshed. Counts are provisional; retry on the next scheduled run.")
-    if total_all["limited"]:
-        lines.append(f"**Coverage note:** {total_all['limited']} PRs reached GitHub's 250-commit listing limit; their commit attribution may be incomplete.")
-    if state.get("last_sync"):
-        refresh = legacy.date(state["last_sync"])
-        lines.append(f"**Last successful data refresh:** {refresh:%d %b %Y, %H:%M:%S} UTC · {refresh.astimezone(ZoneInfo('Europe/Kyiv')):%d %b %Y, %H:%M:%S %Z} (Kyiv)")
-    else:
-        lines.append("**Initial history scan in progress.**")
-    lines += ["", "<sub>Evidence: GitHub identities, exact author/co-author emails, explicit AI-Tool/Made-with trailers, agent branches, labels and generation signatures. Commits are deduplicated by repository and SHA, independently of PR counts; multi-agent records can appear in multiple rows. Week uses commit author dates and PR creation/merge dates in UTC. Includes default-branch history and commits from all PR states; pre-fork default-branch history and automated profile refresh commits are excluded. Direct commits on other branches without PRs, unmarked local/chat assistance, review-only bots and actual AI-written line counts cannot be measured here. All-time means observed history, including previously observed commits after a force-push. Private repository details are not displayed. Scheduled every five minutes.</sub>"]
+        lines.append(f"History scan in progress ({initialized:,}/{len(ids):,} repositories). Counts are provisional.")
+    updated = now.astimezone(ZoneInfo("Europe/Kyiv"))
+    lines += ["", f"**Last updated:** {updated:%d %b %Y, %H:%M} (Kyiv)"]
     return "\n".join(lines)
 
 
 def main():
     now = datetime.now(UTC)
     state = load_state()
-    repos, scope = discover()
+    repos, _ = discover()
     if not repos:
         raise RuntimeError("No repositories discovered; refusing to replace statistics.")
     seed_recent(state, repos, now)
     seed_search(state, repos)
     ids, scanned, errors, _ = scan(state, repos, now)
     save_state(state)
-    legacy.update(render(state, ids, datetime.now(UTC), scope, scanned, errors))
+    legacy.update(render(state, ids, datetime.now(UTC), errors))
     print(f"Repositories: {len(ids)}; refreshed: {scanned}; errors: {errors}")
 
 
