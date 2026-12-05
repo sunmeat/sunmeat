@@ -267,7 +267,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 ## 🤖 AI Coding & GitHub Activity
 
 <!--START_SECTION:codex-github-->
-**30 Nov – 04 Dec 2026 (UTC)** · Week to date (Monday) · **All-time history**
+**30 Nov – 05 Dec 2026 (UTC)** · Week to date (Monday) · **All-time history**
 
 | AI coding agent | Marked commits (week / all) | PRs opened (week / all) | PRs merged (week / all) | Repos (all) |
 |:--|--:|--:|--:|--:|
@@ -279,7 +279,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 **GitHub activity this week:** 324 default-branch commits · 26 PRs opened · 16 PRs merged.
 
-**Last updated:** 05 Dec 2026, 01:44 (Kyiv)
+**Last updated:** 05 Dec 2026, 02:40 (Kyiv)
 <!--END_SECTION:codex-github-->
 
 ## 📊 GitHub Stats
