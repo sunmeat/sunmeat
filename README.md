@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"The problem with object-oriented languages is they’ve got all this implicit environment that they carry around with them. You wanted a banana but what you got was a gorilla holding the banana and the entire jungle."</i><br/>
-  <sub>— <b>Joe Armstrong</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"The first false assumption that underlies the scheduling of systems programming is that all will go well, i.e., that each task will hike only as long as it &quot;ought&quot; to take. A large programming effort, however, consists of many tasks, some chained end-to-end. The probability that each will go well becomes vanishingly small."</i><br/>
+  <sub>— <b>Fred Brooks</b> · Frederick P. Brooks Jr., The Mythical Man-Month · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
