@@ -267,19 +267,19 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 ## 🤖 AI Coding & GitHub Activity
 
 <!--START_SECTION:codex-github-->
-**30 Nov – 06 Dec 2026 (UTC)** · Week to date (Monday) · **All-time history**
+**07 Dec – 07 Dec 2026 (UTC)** · Week to date (Monday) · **All-time history**
 
 | AI coding agent | Marked commits (week / all) | PRs opened (week / all) | PRs merged (week / all) | Repos (all) |
 |:--|--:|--:|--:|--:|
-| 🤖 OpenAI Codex | **8** / 8 | 5 / 5 | 5 / 5 | 3 |
+| 🤖 OpenAI Codex | **0** / 8 | 0 / 5 | 0 / 5 | 3 |
 | 🟠 Claude Code | **0** / 34 | 0 / 0 | 0 / 0 | 3 |
-| 🟣 GitHub Copilot | **12** / 13 | 2 / 2 | 0 / 0 | 3 |
+| 🟣 GitHub Copilot | **0** / 13 | 0 / 2 | 0 / 0 | 3 |
 | 💎 Google Antigravity | **0** / 0 | 0 / 0 | 0 / 0 | 0 |
 | ⚡ Grok Build | **0** / 0 | 0 / 0 | 0 / 0 | 0 |
 
-**GitHub activity this week:** 552 default-branch commits · 28 PRs opened · 17 PRs merged.
+**GitHub activity this week:** 0 default-branch commits · 0 PRs opened · 0 PRs merged.
 
-**Last updated:** 07 Dec 2026, 01:36 (Kyiv)
+**Last updated:** 07 Dec 2026, 06:38 (Kyiv)
 <!--END_SECTION:codex-github-->
 
 ## 📊 GitHub Stats
