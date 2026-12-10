@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"Sometimes, the elegant implementation is a function. Not a method. Not a class. Not a framework. Just a function."</i><br/>
-  <sub>— <b>John Carmack</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"When you feel the need to write a comment, first try to refactor the code so that any comment becomes superfluous."</i><br/>
+  <sub>— <b>Kent Beck</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
