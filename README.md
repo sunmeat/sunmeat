@@ -244,21 +244,21 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 | # | Language | Share of code | Distribution | Repositories | Detected size |
 |--:|:--|--:|:--|--:|--:|
-| 1 | TypeScript | **21.51%** | ████░░░░░░░░░░░░░░░░ | 26 | 5.80 MiB |
-| 2 | JavaScript | **20.87%** | ████░░░░░░░░░░░░░░░░ | 119 | 5.62 MiB |
-| 3 | Python | **15.60%** | ███░░░░░░░░░░░░░░░░░ | 53 | 4.20 MiB |
-| 4 | C# | **15.27%** | ███░░░░░░░░░░░░░░░░░ | 101 | 4.11 MiB |
-| 5 | HTML | **8.01%** | ██░░░░░░░░░░░░░░░░░░ | 151 | 2.16 MiB |
-| 6 | CSS | **7.87%** | ██░░░░░░░░░░░░░░░░░░ | 130 | 2.12 MiB |
-| 7 | C++ | **7.56%** | ██░░░░░░░░░░░░░░░░░░ | 49 | 2.04 MiB |
-| 8 | Java | **2.08%** | ░░░░░░░░░░░░░░░░░░░░ | 22 | 574.04 KiB |
-| 9 | C | **0.44%** | ░░░░░░░░░░░░░░░░░░░░ | 4 | 121.62 KiB |
-| 10 | Kotlin | **0.44%** | ░░░░░░░░░░░░░░░░░░░░ | 2 | 120.50 KiB |
+| 1 | TypeScript | **19.84%** | ████░░░░░░░░░░░░░░░░ | 26 | 5.80 MiB |
+| 2 | JavaScript | **19.64%** | ████░░░░░░░░░░░░░░░░ | 120 | 5.74 MiB |
+| 3 | Python | **14.57%** | ███░░░░░░░░░░░░░░░░░ | 54 | 4.26 MiB |
+| 4 | C# | **14.08%** | ███░░░░░░░░░░░░░░░░░ | 101 | 4.11 MiB |
+| 5 | C++ | **10.54%** | ██░░░░░░░░░░░░░░░░░░ | 50 | 3.08 MiB |
+| 6 | HTML | **7.56%** | ██░░░░░░░░░░░░░░░░░░ | 152 | 2.21 MiB |
+| 7 | CSS | **7.37%** | █░░░░░░░░░░░░░░░░░░░ | 131 | 2.15 MiB |
+| 8 | Java | **2.93%** | █░░░░░░░░░░░░░░░░░░░ | 23 | 877.08 KiB |
+| 9 | C | **1.36%** | ░░░░░░░░░░░░░░░░░░░░ | 5 | 407.96 KiB |
+| 10 | Go | **0.68%** | ░░░░░░░░░░░░░░░░░░░░ | 1 | 203.38 KiB |
 
-**Languages/formats found:** 17 · **Repositories scanned:** 291 (274 with language data, 25 accessible private, 7 forks) · **Detected code:** 26.95 MiB.
-**Other 7 languages:** 0.36% of detected code.
+**Languages/formats found:** 21 · **Repositories scanned:** 292 (275 with language data, 25 accessible private, 8 forks) · **Detected code:** 29.22 MiB.
+**Other 11 languages:** 1.43% of detected code.
 
-**Last successful refresh:** 10 Dec 2026, 19:52:44 UTC · 10 Dec 2026, 21:52:44 EET (Kyiv)
+**Last successful refresh:** 11 Dec 2026, 10:21:28 UTC · 11 Dec 2026, 12:21:28 EET (Kyiv)
 
 <sub>Data: GitHub Linguist /languages API. Percentages use detected file bytes across detected languages and formats, excluding Rich Text Format entirely, not repository counts, lines written, or time spent. All accessible owned repositories are included, including forks and archived repos. Private repos require a permitted token; only aggregate statistics are exposed. GitHub Linguist can exclude generated and vendor code. Scheduled hourly.</sub>
 <!--END_SECTION:repo-languages-->
