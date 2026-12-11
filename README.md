@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"When you feel the need to write a comment, first try to refactor the code so that any comment becomes superfluous."</i><br/>
-  <sub>— <b>Kent Beck</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"JavaScript, purely by accident, has become the most popular programming language in the world."</i><br/>
+  <sub>— <b>Douglas Crockford</b> · Coders at Work · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
