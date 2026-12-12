@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"The computing scientist’s main challenge is not to get confused by the complexities of his own making."</i><br/>
-  <sub>— <b>Edsger W. Dijkstra</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"It&#x27;s fun to sit at a terminal and let the code flow. It sounds strange, but it just comes out my brain; once I&#x27;m started, I don&#x27;t have to think about it."</i><br/>
+  <sub>— <b>Gary Kildall</b> · Programmers at Work · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
