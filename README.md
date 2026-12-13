@@ -247,18 +247,18 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 | 1 | JavaScript | **19.84%** | ████░░░░░░░░░░░░░░░░ | 120 | 5.81 MiB |
 | 2 | TypeScript | **19.80%** | ████░░░░░░░░░░░░░░░░ | 26 | 5.80 MiB |
 | 3 | Python | **14.53%** | ███░░░░░░░░░░░░░░░░░ | 54 | 4.26 MiB |
-| 4 | C# | **14.04%** | ███░░░░░░░░░░░░░░░░░ | 101 | 4.11 MiB |
-| 5 | C++ | **10.51%** | ██░░░░░░░░░░░░░░░░░░ | 50 | 3.08 MiB |
-| 6 | HTML | **7.54%** | ██░░░░░░░░░░░░░░░░░░ | 152 | 2.21 MiB |
+| 4 | C# | **14.05%** | ███░░░░░░░░░░░░░░░░░ | 102 | 4.11 MiB |
+| 5 | C++ | **10.51%** | ██░░░░░░░░░░░░░░░░░░ | 51 | 3.08 MiB |
+| 6 | HTML | **7.53%** | ██░░░░░░░░░░░░░░░░░░ | 152 | 2.21 MiB |
 | 7 | CSS | **7.35%** | █░░░░░░░░░░░░░░░░░░░ | 131 | 2.15 MiB |
 | 8 | Java | **2.92%** | █░░░░░░░░░░░░░░░░░░░ | 23 | 877.08 KiB |
 | 9 | C | **1.36%** | ░░░░░░░░░░░░░░░░░░░░ | 5 | 407.96 KiB |
 | 10 | Go | **0.68%** | ░░░░░░░░░░░░░░░░░░░░ | 1 | 203.38 KiB |
 
-**Languages/formats found:** 21 · **Repositories scanned:** 292 (275 with language data, 25 accessible private, 8 forks) · **Detected code:** 29.29 MiB.
+**Languages/formats found:** 21 · **Repositories scanned:** 293 (275 with language data, 26 accessible private, 8 forks) · **Detected code:** 29.30 MiB.
 **Other 11 languages:** 1.43% of detected code.
 
-**Last successful refresh:** 12 Dec 2026, 19:53:37 UTC · 12 Dec 2026, 21:53:37 EET (Kyiv)
+**Last successful refresh:** 13 Dec 2026, 08:41:49 UTC · 13 Dec 2026, 10:41:49 EET (Kyiv)
 
 <sub>Data: GitHub Linguist /languages API. Percentages use detected file bytes across detected languages and formats, excluding Rich Text Format entirely, not repository counts, lines written, or time spent. All accessible owned repositories are included, including forks and archived repos. Private repos require a permitted token; only aggregate statistics are exposed. GitHub Linguist can exclude generated and vendor code. Scheduled hourly.</sub>
 <!--END_SECTION:repo-languages-->
