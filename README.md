@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"Programming is similar to a game of golf. The point is not getting the ball in the hole but how many strokes it takes."</i><br/>
-  <sub>— <b>Harlan Mills</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"I start with drawing the data structures, and I spend a lot of time thinking about them. I also think about what the program has to go through before I start writing code."</i><br/>
+  <sub>— <b>Gary Kildall</b> · Programmers at Work · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
