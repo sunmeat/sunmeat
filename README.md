@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"Success is a lousy teacher. It seduces smart people into thinking they can&#x27;t lose."</i><br/>
-  <sub>— <b>Bill Gates</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"How do we convince people that in programming simplicity and clarity — in short: what mathematicians call &quot;elegance&quot; — are not a dispensable luxury, but a crucial matter that decides between success and failure?"</i><br/>
+  <sub>— <b>Edsger W. Dijkstra</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
