@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"Science is what we understand well enough to explain to a computer. Art is everything else we do."</i><br/>
-  <sub>— <b>Donald Knuth</b> · Foreword to A=B (1996) · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"With the right programming, a computer can become a theater, a musical instrument, a reference book, a chess opponent. No other entity in the world except a human being has such an adaptable, universal nature."</i><br/>
+  <sub>— <b>Danny Hillis</b> · The Pattern On The Stone: The Simple Ideas That Make Computers Work · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
