@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"Fancy algorithms are slow when n is small, and n is usually small."</i><br/>
-  <sub>— <b>Rob Pike</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"Coding is &quot;90 percent finished&quot; for half of the total coding time. Debugging is &quot;99 percent complete&quot; most of the time."</i><br/>
+  <sub>— <b>Fred Brooks</b> · The Mythical Man-Month · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
