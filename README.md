@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"There are few things more frustrating or time wasting than debugging. Wouldn&#x27;t it be a hell of a lot quicker if we just didn&#x27;t create the bugs in the first place?"</i><br/>
-  <sub>— <b>Martin Fowler</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"If you have a procedure with 10 parameters, you probably missed some."</i><br/>
+  <sub>— <b>Alan Perlis</b> · Epigrams on Programming (1982) · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
