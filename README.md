@@ -244,21 +244,21 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 | # | Language | Share of code | Distribution | Repositories | Detected size |
 |--:|:--|--:|:--|--:|--:|
-| 1 | Rust | **36.66%** | ███████░░░░░░░░░░░░░ | 1 | 19.80 MiB |
-| 2 | JavaScript | **14.33%** | ███░░░░░░░░░░░░░░░░░ | 128 | 7.74 MiB |
-| 3 | TypeScript | **12.98%** | ███░░░░░░░░░░░░░░░░░ | 28 | 7.01 MiB |
-| 4 | C# | **9.90%** | ██░░░░░░░░░░░░░░░░░░ | 103 | 5.35 MiB |
+| 1 | Rust | **36.63%** | ███████░░░░░░░░░░░░░ | 1 | 19.80 MiB |
+| 2 | JavaScript | **14.34%** | ███░░░░░░░░░░░░░░░░░ | 128 | 7.75 MiB |
+| 3 | TypeScript | **13.02%** | ███░░░░░░░░░░░░░░░░░ | 28 | 7.04 MiB |
+| 4 | C# | **9.89%** | ██░░░░░░░░░░░░░░░░░░ | 103 | 5.35 MiB |
 | 5 | Python | **7.91%** | ██░░░░░░░░░░░░░░░░░░ | 56 | 4.28 MiB |
 | 6 | C++ | **5.70%** | █░░░░░░░░░░░░░░░░░░░ | 51 | 3.08 MiB |
 | 7 | HTML | **4.58%** | █░░░░░░░░░░░░░░░░░░░ | 158 | 2.48 MiB |
-| 8 | CSS | **4.24%** | █░░░░░░░░░░░░░░░░░░░ | 133 | 2.29 MiB |
+| 8 | CSS | **4.23%** | █░░░░░░░░░░░░░░░░░░░ | 133 | 2.29 MiB |
 | 9 | Java | **1.54%** | ░░░░░░░░░░░░░░░░░░░░ | 24 | 851.25 KiB |
 | 10 | C | **0.74%** | ░░░░░░░░░░░░░░░░░░░░ | 6 | 407.96 KiB |
 
-**Languages/formats found:** 31 · **Repositories scanned:** 299 (284 with language data, 28 accessible private, 9 forks) · **Detected code:** 54.03 MiB.
+**Languages/formats found:** 31 · **Repositories scanned:** 299 (284 with language data, 28 accessible private, 9 forks) · **Detected code:** 54.06 MiB.
 **Other 21 languages:** 1.42% of detected code.
 
-**Last successful refresh:** 18 Dec 2026, 21:17:10 UTC · 18 Dec 2026, 23:17:10 EET (Kyiv)
+**Last successful refresh:** 19 Dec 2026, 00:36:41 UTC · 19 Dec 2026, 02:36:41 EET (Kyiv)
 
 <sub>Data: GitHub Linguist /languages API. Percentages use detected file bytes across detected languages and formats, excluding Rich Text Format entirely, not repository counts, lines written, or time spent. All accessible owned repositories are included, including forks and archived repos. Private repos require a permitted token; only aggregate statistics are exposed. GitHub Linguist can exclude generated and vendor code. Scheduled hourly.</sub>
 <!--END_SECTION:repo-languages-->
