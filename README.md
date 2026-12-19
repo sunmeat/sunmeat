@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"I don&#x27;t believe in the sort of eureka moment idea. I think it&#x27;s a myth. I&#x27;m very suspicious that actually Archimedes had been thinking about that problem for a long time."</i><br/>
-  <sub>— <b>Tim Berners-Lee</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"One must assume that there will be lots of bugs, and plan an orderly procedure for snaking them out."</i><br/>
+  <sub>— <b>Fred Brooks</b> · The Mythical Man-Month · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
