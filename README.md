@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"The effective exploitation of his powers of abstraction must be regarded as one of the most vital activities of a competent programmer."</i><br/>
-  <sub>— <b>Edsger W. Dijkstra</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"I don&#x27;t believe in the sort of eureka moment idea. I think it&#x27;s a myth. I&#x27;m very suspicious that actually Archimedes had been thinking about that problem for a long time."</i><br/>
+  <sub>— <b>Tim Berners-Lee</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
