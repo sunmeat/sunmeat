@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"What&#x27;s very important from my point of view is that there is one web. Anyone that tries to chop it into two will find that their piece looks very boring."</i><br/>
-  <sub>— <b>Tim Berners-Lee</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"You can’t trust code that you did not totally create yourself."</i><br/>
+  <sub>— <b>Ken Thompson</b> · Reflections on Trusting Trust (1984) · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
