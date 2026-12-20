@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"One must assume that there will be lots of bugs, and plan an orderly procedure for snaking them out."</i><br/>
+  <i>"Very good professional programmers are ten times as productive as poor ones, at same training and two-year experience level."</i><br/>
   <sub>— <b>Fred Brooks</b> · The Mythical Man-Month · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
