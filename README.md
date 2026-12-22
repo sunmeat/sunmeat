@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"The proper use of comments is to compensate for our failure to express ourself in code."</i><br/>
-  <sub>— <b>Robert C. Martin</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"There is no programming language, no matter how structured, that will prevent programmers from making bad programs."</i><br/>
+  <sub>— <b>Lawrence Flon</b> · Larry Flon (1975) &quot;On research in structured programming&quot;. SIGPLAN Not., 10(10), pp.16–17 · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
