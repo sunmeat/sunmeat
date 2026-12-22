@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"I’ll use dirty tricks for two reasons. One is, if it’s really going to give me a performance improvement. Or sometimes just for pure pleasure. In any case, I document it; I don’t just put it in there."</i><br/>
-  <sub>— <b>Donald Knuth</b> · Coders at Work · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"Cleaning code does NOT take time. NOT cleaning code does take time."</i><br/>
+  <sub>— <b>Robert C. Martin</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
