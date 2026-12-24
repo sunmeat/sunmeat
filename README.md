@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"Very good professional programmers are ten times as productive as poor ones, at same training and two-year experience level."</i><br/>
-  <sub>— <b>Fred Brooks</b> · The Mythical Man-Month · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"Talk is cheap. Show me the code."</i><br/>
+  <sub>— <b>Linus Torvalds</b> · Linux kernel mailing list (2000) · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
