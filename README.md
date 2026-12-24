@@ -244,21 +244,21 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 | # | Language | Share of code | Distribution | Repositories | Detected size |
 |--:|:--|--:|:--|--:|--:|
-| 1 | Rust | **33.31%** | ███████░░░░░░░░░░░░░ | 1 | 19.80 MiB |
+| 1 | Rust | **33.30%** | ███████░░░░░░░░░░░░░ | 1 | 19.80 MiB |
 | 2 | TypeScript | **18.05%** | ████░░░░░░░░░░░░░░░░ | 28 | 10.73 MiB |
-| 3 | JavaScript | **15.50%** | ███░░░░░░░░░░░░░░░░░ | 130 | 9.22 MiB |
-| 4 | C# | **9.00%** | ██░░░░░░░░░░░░░░░░░░ | 103 | 5.35 MiB |
-| 5 | Python | **7.21%** | █░░░░░░░░░░░░░░░░░░░ | 57 | 4.28 MiB |
+| 3 | JavaScript | **15.52%** | ███░░░░░░░░░░░░░░░░░ | 130 | 9.23 MiB |
+| 4 | C# | **8.99%** | ██░░░░░░░░░░░░░░░░░░ | 103 | 5.35 MiB |
+| 5 | Python | **7.20%** | █░░░░░░░░░░░░░░░░░░░ | 57 | 4.28 MiB |
 | 6 | C++ | **5.18%** | █░░░░░░░░░░░░░░░░░░░ | 51 | 3.08 MiB |
 | 7 | HTML | **4.43%** | █░░░░░░░░░░░░░░░░░░░ | 159 | 2.64 MiB |
 | 8 | CSS | **3.87%** | █░░░░░░░░░░░░░░░░░░░ | 133 | 2.30 MiB |
 | 9 | Java | **1.42%** | ░░░░░░░░░░░░░░░░░░░░ | 25 | 866.06 KiB |
 | 10 | C | **0.67%** | ░░░░░░░░░░░░░░░░░░░░ | 6 | 407.96 KiB |
 
-**Languages/formats found:** 31 · **Repositories scanned:** 302 (287 with language data, 29 accessible private, 9 forks) · **Detected code:** 59.46 MiB.
+**Languages/formats found:** 31 · **Repositories scanned:** 302 (287 with language data, 29 accessible private, 9 forks) · **Detected code:** 59.47 MiB.
 **Other 21 languages:** 1.36% of detected code.
 
-**Last successful refresh:** 23 Dec 2026, 23:05:42 UTC · 24 Dec 2026, 01:05:42 EET (Kyiv)
+**Last successful refresh:** 24 Dec 2026, 03:22:38 UTC · 24 Dec 2026, 05:22:38 EET (Kyiv)
 
 <sub>Data: GitHub Linguist /languages API. Percentages use detected file bytes across detected languages and formats, excluding Rich Text Format entirely, not repository counts, lines written, or time spent. All accessible owned repositories are included, including forks and archived repos. Private repos require a permitted token; only aggregate statistics are exposed. GitHub Linguist can exclude generated and vendor code. Scheduled hourly.</sub>
 <!--END_SECTION:repo-languages-->
