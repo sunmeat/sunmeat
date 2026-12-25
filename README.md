@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"If people do not believe that mathematics is simple, it is only because they do not realize how complicated life is."</i><br/>
-  <sub>— <b>John von Neumann</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"Good architecture is necessary to give programs enough structure to be able to grow large without collapsing into a puddle of confusion."</i><br/>
+  <sub>— <b>Douglas Crockford</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
