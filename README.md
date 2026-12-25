@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"Programming is programming. If you get good at programming, it doesn&#x27;t matter which language you learned it in, because you&#x27;ll be able to do programming in any language."</i><br/>
-  <sub>— <b>Richard Stallman</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"If people do not believe that mathematics is simple, it is only because they do not realize how complicated life is."</i><br/>
+  <sub>— <b>John von Neumann</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
