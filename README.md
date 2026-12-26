@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"A beautiful program is like a beautiful theorem: It does the job elegantly."</i><br/>
-  <sub>— <b>Butler Lampson</b> · Programmers at Work · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"The best book on programming for the layman is Alice in Wonderland, but that&#x27;s because it&#x27;s the best book on anything for the layman."</i><br/>
+  <sub>— <b>Alan Perlis</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
