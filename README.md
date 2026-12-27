@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"When I invented the web, I didn&#x27;t have to ask anyone&#x27;s permission."</i><br/>
-  <sub>— <b>Tim Berners-Lee</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"Simplicity is prerequisite for reliability."</i><br/>
+  <sub>— <b>Edsger W. Dijkstra</b> · How do we tell truths that might hurt? (1975) · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
