@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"The best book on programming for the layman is Alice in Wonderland, but that&#x27;s because it&#x27;s the best book on anything for the layman."</i><br/>
-  <sub>— <b>Alan Perlis</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"As soon as an Analytical Engine exists, it will necessarily guide the future course of science."</i><br/>
+  <sub>— <b>Charles Babbage</b> · Passages from the Life of a Philosopher · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
