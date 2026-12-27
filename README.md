@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"The programmer, like the poet, works only slightly removed from pure thought-stuff. He builds his castles in the air, from air, creating by exertion of the imagination. Few media of creation are so flexible, so easy to polish and rework, so readily capable of realizing grand conceptual structures."</i><br/>
-  <sub>— <b>Fred Brooks</b> · Frederick P. Brooks Jr., The Mythical Man-Month · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"There is no programming language, no matter how structured, that will prevent programmers from making bad programs."</i><br/>
+  <sub>— <b>Lawrence Flon</b> · Larry Flon (1975) &quot;On research in structured programming&quot;. SIGPLAN Not., 10(10), pp.16–17 · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
