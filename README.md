@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"The errors which arise from the absence of facts are far more numerous and more durable than those which result from unsound reasoning respecting true data."</i><br/>
-  <sub>— <b>Charles Babbage</b> · On the Economy of Machinery and Manufactures, 1832/1841 · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"It was a turning point in my programming career when I realized that I didn&#x27;t have to win every argument."</i><br/>
+  <sub>— <b>Ward Cunningham</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
