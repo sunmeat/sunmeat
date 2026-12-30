@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"If you want more effective programmers, you will discover that they should not waste their time debugging, they should not introduce the bugs to start with."</i><br/>
-  <sub>— <b>Edsger W. Dijkstra</b> · The Humble Programmer (1972) · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"The separation of architectural effort from implementation is a very powerful way of getting conceptual integrity on very large projects."</i><br/>
+  <sub>— <b>Fred Brooks</b> · The Mythical Man-Month · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
