@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"The cleaner and nicer the program, the faster it&#x27;s going to run. And if it doesn&#x27;t, it&#x27;ll be easy to make it fast."</i><br/>
-  <sub>— <b>Joshua Bloch</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"The programs we use to conjure processes are like a sorcerer&#x27;s spells. They are carefully composed from symbolic expressions in arcane and esoteric programming languages that prescribe the tasks we want our processes to perform."</i><br/>
+  <sub>— <b>Hal Abelson</b> · Structure and Interpretation of Computer Programs · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
