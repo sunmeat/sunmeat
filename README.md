@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"C++ certainly has its good points. But by and large I think it&#x27;s a bad language. It does a lot of things half well and it’s just a garbage heap of ideas that are mutually exclusive. It’s way too big, way too complex. And it’s obviously built by a committee."</i><br/>
-  <sub>— <b>Ken Thompson</b> · Ken Thompson; cited in Seibel, Peter (2009). Coders At Work. p. 475. · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"Programming is similar to a game of golf. The point is not getting the ball in the hole but how many strokes it takes."</i><br/>
+  <sub>— <b>Harlan Mills</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
