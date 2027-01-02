@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"Programming is similar to a game of golf. The point is not getting the ball in the hole but how many strokes it takes."</i><br/>
-  <sub>— <b>Harlan Mills</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"If you have a procedure with 10 parameters, you probably missed some."</i><br/>
+  <sub>— <b>Alan Perlis</b> · Epigrams on Programming (1982) · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
