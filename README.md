@@ -258,7 +258,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 **Languages/formats found:** 31 · **Repositories scanned:** 303 (288 with language data, 30 accessible private, 9 forks) · **Detected code:** 61.55 MiB.
 **Other 21 languages:** 1.33% of detected code.
 
-**Last successful refresh:** 01 Jan 2027, 23:48:01 UTC · 02 Jan 2027, 01:48:01 EET (Kyiv)
+**Last successful refresh:** 02 Jan 2027, 06:35:34 UTC · 02 Jan 2027, 08:35:34 EET (Kyiv)
 
 <sub>Data: GitHub Linguist /languages API. Percentages use detected file bytes across detected languages and formats, excluding Rich Text Format entirely, not repository counts, lines written, or time spent. All accessible owned repositories are included, including forks and archived repos. Private repos require a permitted token; only aggregate statistics are exposed. GitHub Linguist can exclude generated and vendor code. Scheduled hourly.</sub>
 <!--END_SECTION:repo-languages-->
