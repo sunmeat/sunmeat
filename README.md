@@ -334,7 +334,7 @@ WebStorm                 4 hrs 13 mins       █████████░░�
 
 <!--START_SECTION:programming-quote-->
 <p align="center">
-  <i>"It turns out that style matters in programming for the same reason that it matters in writing. It makes for better reading."</i><br/>
-  <sub>— <b>Douglas Crockford</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
+  <i>"In handling resources, strive to avoid disaster rather than to attain an optimum."</i><br/>
+  <sub>— <b>Butler Lampson</b> · Programming Quotes API collection · <a href="https://github.com/mudroljub/programming-quotes-api/blob/master/data/quotes.json">Quote collection</a></sub>
 </p>
 <!--END_SECTION:programming-quote-->
